@@ -1,0 +1,24 @@
+{# The 3 offers. Edit the copy and products in src/_data/offerBundles.json #}
+{% set obLang = lang or 'ar' %}
+<div class="row g-4 offer-bundles">
+  {% for offer in offerBundles %}
+  {% set offerItems = products | byIds(offer.product_ids) %}
+  {% set offerTotal = offerItems | sumPrice %}
+  <div class="col-lg-4">
+    <article class="offer-bundle-card h-100" id="offer-{{ offer.id }}">
+      <div class="offer-bundle-head"><i class="bi {{ offer.icon }}" aria-hidden="true"></i><h3>{{ offer.title_en if obLang == 'en' else offer.title_ar }}</h3></div>
+      <p class="offer-bundle-copy">{{ offer.copy_en if obLang == 'en' else offer.copy_ar }}</p>
+      <ul class="offer-bundle-items">
+        {% for p in offerItems %}
+        <li><a href="{{ ('/products/' + (p.slug_en if obLang == 'en' else p.slug) + '/') | localeUrl(obLang) | url }}"><img src="{{ p.main_image | url }}" alt="{{ p.name_en if obLang == 'en' else p.name }}" width="64" height="64" loading="lazy" decoding="async"><span>{{ p.name_en if obLang == 'en' else p.name }}</span></a><b>{{ p.price | egp }}</b></li>
+        {% endfor %}
+      </ul>
+      {% if offer.show_total %}<div class="offer-bundle-total"><span>{{ 'One price for both' if obLang == 'en' else 'السعر الواحد للاتنين' }}</span><strong>{{ offerTotal | egp }}</strong></div>{% endif %}
+      <div class="offer-bundle-actions mt-auto">
+        <a class="btn btn-success rounded-pill" href="https://wa.me/{{ settings.whatsapp | replace('+','') }}?text={{ (offer.whatsapp_en if obLang == 'en' else offer.whatsapp_ar) | urlencode }}" target="_blank" rel="noopener" onclick="trackWhatsappLead('offer_{{ offer.id }}')"><i class="bi bi-whatsapp"></i> {{ 'Get this offer' if obLang == 'en' else 'اطلب العرض' }}</a>
+        {% if offer.category_slug_ar %}<a class="btn btn-outline-dark rounded-pill" href="{{ ('/categories/' + (offer.category_slug_en if obLang == 'en' else offer.category_slug_ar) + '/') | localeUrl(obLang) | url }}">{{ 'All umbrellas' if obLang == 'en' else 'كل الشماسي' }}</a>{% endif %}
+      </div>
+    </article>
+  </div>
+  {% endfor %}
+</div>
