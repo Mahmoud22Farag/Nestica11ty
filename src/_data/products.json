@@ -2,7 +2,7 @@
   {
     "id": 212,
     "name": "شمسية ديكو 3م كلاسيك",
-    "price": 9000,
+    "price": 7800,
     "category": "شمسيات",
     "category_id": 4,
     "is_active": true,
@@ -11,9 +11,9 @@
     "gallery": [
       "/assets/images/optimized/5eba75dcd805.webp"
     ],
-    "catalog_title": "شمسية ديكو 3م كلاسيك | EGP 9,000",
+    "catalog_title": "شمسية ديكو 3م كلاسيك | EGP 7,800",
     "card_description": "تصميم رفيع",
-    "feed_title": "شمسية ديكو 3م كلاسيك | EGP 9,000",
+    "feed_title": "شمسية ديكو 3م كلاسيك | EGP 7,800",
     "description": "الخامات والجودة:\n- خشب زان أحمر\n- مدهون لمعالجة الرطوبة\n- ريش مصفحة\n- قاعدة حديد مدهون إلكتروستاتيك\n\nالتصميم العملي:\n- عمود 6 سم\n- متحركة\n- العجل مزود بفرامل للتثبيت\n\nالقماش / التنجيد:\n- قماش كلارو سعودي\n- كثافة 650\n\nخيارات التخصيص:\n- متاح جميع الألوان\n- متاح طباعة لوجو\n\nإضافة اللوجو: 150 جنيه لكل لوجو. التكلفة حسب عدد اللوجوهات: لوجو واحد 150 جنيه، لوجوين 300 جنيه، وهكذا.",
     "category_name": "شمسيات حدائق وOutdoor",
     "category_slug": "شمسيات",
@@ -40,11 +40,10 @@
     "description_en": "Deco Umbrella 3 m Classic is a outdoor umbrellas model from Nestica.\n\nMaterials and quality:\n- Red beech wood\n- Coated for moisture resistance\n- Reinforced ribs\n- Electrostatic-coated metal base\n\nPractical design:\n- Pole 6 cm\n- Mobile\n- Wheels include locking brakes\n\nFabric / upholstery:\n- Saudi Claro fabric\n- Density: 650\n\nCustomization options:\n- All colors are available\n- Logo printing is available\n\nOptional logo printing: EGP 150 per logo. Total cost depends on the number of logos: one logo costs EGP 150, two logos cost EGP 300, and so on.",
     "seo_title_en": "Deco Umbrella 3 m Classic | Outdoor Furniture in Egypt",
     "seo_description_en": "Explore Deco Umbrella 3 m Classic from Nestica. View the base price, materials, specifications, customization options and suitable outdoor spaces in Egypt.",
-    "catalog_title_en": "Deco Umbrella 3 m Classic | EGP 9,000",
-    "feed_title_en": "Deco Umbrella 3 m Classic | EGP 9,000",
+    "catalog_title_en": "Deco Umbrella 3 m Classic | EGP 7,800",
+    "feed_title_en": "Deco Umbrella 3 m Classic | EGP 7,800",
     "category_slug_en": "outdoor-umbrellas",
     "slug_en": "p212-deco-umbrella-3-m-classic",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/5eba75dcd805-480.webp",
@@ -60,8 +59,7 @@
       }
     ],
     "dimensions": "المقاس: 3 متر",
-    "dimensions_en": "Size: 3 m",
-    "old_price": 10000
+    "dimensions_en": "Size: 3 m"
   },
   {
     "id": 6,
@@ -108,7 +106,6 @@
     "feed_title_en": "Classic Umbrella 4 m | EGP 9,450",
     "category_slug_en": "outdoor-umbrellas",
     "slug_en": "p6-classic-umbrella-4-m",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/4fd5533611e8-480.webp",
@@ -124,8 +121,7 @@
       }
     ],
     "dimensions": "المقاس: 4 متر",
-    "dimensions_en": "Size: 4 m",
-    "old_price": 10500
+    "dimensions_en": "Size: 4 m"
   },
   {
     "id": 79,
@@ -174,7 +170,6 @@
     "feed_title_en": "Side Cantilever Umbrella 3×3 | EGP 25,200",
     "category_slug_en": "outdoor-umbrellas",
     "slug_en": "p79-side-cantilever-umbrella-33",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/9f1ebb47acc7-480.webp",
@@ -190,8 +185,7 @@
       }
     ],
     "dimensions": "المقاس: 3 × 3 متر",
-    "dimensions_en": "Size: 3 × 3 m",
-    "old_price": 28000
+    "dimensions_en": "Size: 3 × 3 m"
   },
   {
     "id": 80,
@@ -237,7 +231,6 @@
     "feed_title_en": "Side Cantilever Umbrella 4×4 | EGP 29,700",
     "category_slug_en": "outdoor-umbrellas",
     "slug_en": "p80-side-cantilever-umbrella-44",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/7f5acecd4638-480.webp",
@@ -249,14 +242,12 @@
       }
     ],
     "dimensions": "المقاس: 4 × 4 متر",
-    "dimensions_en": "Size: 4 × 4 m",
-    "old_price": 33000
+    "dimensions_en": "Size: 4 × 4 m"
   },
   {
     "id": 8,
     "name": "مرجيحة سولو راتان",
     "price": 5490,
-    "is_offer": true,
     "category": "مراجيح",
     "category_id": 6,
     "is_active": true,
@@ -309,8 +300,7 @@
       }
     ],
     "dimensions": "العرض 105 × العمق 100 × الارتفاع 210 سم",
-    "dimensions_en": "W 105 × D 100 × H 210 cm",
-    "old_price": 6100
+    "dimensions_en": "W 105 × D 100 × H 210 cm"
   },
   {
     "id": 9,
@@ -372,15 +362,12 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: 200 × 70 سم · الكرسي: 70 × 70 سم · الترابيزة: 60 × 90 سم",
-    "dimensions_en": "3-seat sofa: 200 × 70 cm · Chair: 70 × 70 cm · Table: 60 × 90 cm",
-    "old_price": 15000,
-    "is_offer": true
+    "dimensions_en": "3-seat sofa: 200 × 70 cm · Chair: 70 × 70 cm · Table: 60 × 90 cm"
   },
   {
     "id": 10,
     "name": "طقم دوبار سكاي",
     "price": 15750,
-    "is_offer": true,
     "category": "دوبار",
     "category_id": 8,
     "is_active": true,
@@ -433,14 +420,12 @@
       }
     ],
     "dimensions": "الكنبة: عرض 220 × عمق 65 × ارتفاع 90 سم\nالكرسي: عرض 100 × عمق 85 × ارتفاع 90 سم\nالترابيزة: عرض 160 × ارتفاع 45 سم",
-    "dimensions_en": "Sofa: W 220 × D 65 × H 90 cm\nChair: W 100 × D 85 × H 90 cm\nTable: W 160 × H 45 cm",
-    "old_price": 17500
+    "dimensions_en": "Sofa: W 220 × D 65 × H 90 cm\nChair: W 100 × D 85 × H 90 cm\nTable: W 160 × H 45 cm"
   },
   {
     "id": 11,
     "name": "طقم دوبار أوشن",
     "price": 11700,
-    "is_offer": true,
     "category": "دوبار",
     "category_id": 8,
     "is_active": true,
@@ -497,14 +482,12 @@
       }
     ],
     "dimensions": "الكنبة: عرض 160 × ارتفاع 85 سم\nالكرسي: عرض 85 × عمق 85 سم\nالترابيزة: عرض 160 × ارتفاع 45 سم",
-    "dimensions_en": "Sofa: W 160 × H 85 cm\nChair: W 85 × D 85 cm\nTable: W 160 × H 45 cm",
-    "old_price": 13000
+    "dimensions_en": "Sofa: W 160 × H 85 cm\nChair: W 85 × D 85 cm\nTable: W 160 × H 45 cm"
   },
   {
     "id": 12,
     "name": "طقم ميترو",
     "price": 16200,
-    "is_offer": true,
     "category": "حديد",
     "category_id": 1,
     "is_active": true,
@@ -558,14 +541,12 @@
       }
     ],
     "dimensions": "الكنبة: عرض 130 × عمق 70 × ارتفاع 70 سم\nالكرسي: عرض 70 × عمق 70 × ارتفاع 70 سم\nالترابيزة: عرض 90 × عمق 60 سم",
-    "dimensions_en": "Sofa: W 130 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 90 × D 60 cm",
-    "old_price": 18000
+    "dimensions_en": "Sofa: W 130 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 90 × D 60 cm"
   },
   {
     "id": 15,
     "name": "طقم ريدج",
     "price": 15300,
-    "is_offer": true,
     "category": "حديد",
     "category_id": 1,
     "is_active": true,
@@ -622,8 +603,7 @@
       }
     ],
     "dimensions": "الركنة: 180 + 180 سم · عمق 70 · ارتفاع 70 سم\nالترابيزة: عرض 70 × عمق 70 سم",
-    "dimensions_en": "Corner: 180 + 180 cm · D 70 · H 70 cm\nTable: W 70 × D 70 cm",
-    "old_price": 17000
+    "dimensions_en": "Corner: 180 + 180 cm · D 70 · H 70 cm\nTable: W 70 × D 70 cm"
   },
   {
     "id": 17,
@@ -670,7 +650,6 @@
     "feed_title_en": "Set Lounge | EGP 12,600",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p17-set-lounge",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/e449e611a9de-480.webp",
@@ -682,13 +661,12 @@
       }
     ],
     "dimensions": "الكنبة: عرض 180 × ارتفاع 70 سم\nالبف: عرض 50 × عمق 50 × ارتفاع 40 سم\nالترابيزة: عرض 90 × عمق 60 × ارتفاع 40 سم",
-    "dimensions_en": "Sofa: W 180 × H 70 cm\nPouf: W 50 × D 50 × H 40 cm\nTable: W 90 × D 60 × H 40 cm",
-    "old_price": 14000
+    "dimensions_en": "Sofa: W 180 × H 70 cm\nPouf: W 50 × D 50 × H 40 cm\nTable: W 90 × D 60 × H 40 cm"
   },
   {
     "id": 18,
     "name": "سفرة أكواريو",
-    "price": 18000,
+    "price": 16000,
     "category": "حديد",
     "category_id": 1,
     "is_active": true,
@@ -698,9 +676,9 @@
       "/assets/images/optimized/8f04923bad4b.webp",
       "/assets/images/optimized/58d352e53ca8.webp"
     ],
-    "catalog_title": "سفرة أكواريو | EGP 18,000",
+    "catalog_title": "سفرة أكواريو | EGP 16,000",
     "card_description": "4 كرسي معدن (أبيض)",
-    "feed_title": "سفرة أكواريو | EGP 18,000",
+    "feed_title": "سفرة أكواريو | EGP 16,000",
     "description": "سفره معدن مكونه من  4كراسي وطاولة \n\nالخامات\n\n» حديد دهان إلكتروستاتيك ضد العوامل الجوية \n»  قماش ووتر بروف صن بيتش مستورد أصلي عالي الجودة  \nقابل للتغيير إلى زجاج أو معدن أو بديل رخام أو رخام طبيعي\n\n\nالألوان\n»  القماش:  ابيض\n» دهان المعدن: ابيض\nمتاح التعديل في الألوان\n\nقطاع حديد:كرسي 22 وترابيزه 2*6\nقابل للزيادة\n\nارتفاع الاسفنج: 7 سم\nقابل للزيادة",
     "category_name": "أثاث Outdoor حديد",
     "category_slug": "حديد",
@@ -726,8 +704,8 @@
     "description_en": "Materials\n\n» Metal with electrostatic outdoor coating\n» High-quality imported Sun Beach waterproof fabric\nCan be changed to glass, metal, marble-look surface, or marble\n\nColors\n» Fabric: White\n» Metal color: White\n\nCan be increased\n\nFoam thickness: 7 cm\nCan be increased\n\nCustomization, final dimensions, colors and availability should be confirmed with Nestica before ordering.",
     "seo_title_en": "Dining Set Aquario | Outdoor Furniture in Egypt",
     "seo_description_en": "Explore Dining Set Aquario from Nestica. View the base price, materials, specifications, customization options and suitable outdoor spaces in Egypt.",
-    "catalog_title_en": "Dining Set Aquario | EGP 18,000",
-    "feed_title_en": "Dining Set Aquario | EGP 18,000",
+    "catalog_title_en": "Dining Set Aquario | EGP 16,000",
+    "feed_title_en": "Dining Set Aquario | EGP 16,000",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p18-dining-set-aquario",
     "image_variants": [
@@ -745,15 +723,12 @@
       }
     ],
     "dimensions": "الترابيزة: عرض 160 × عمق 85 × ارتفاع 93 سم\nالكرسي (×4): عرض 57 × عمق 50 × ارتفاع 94.6 سم",
-    "dimensions_en": "Table: W 160 × D 85 × H 93 cm\nChair (×4): W 57 × D 50 × H 94.6 cm",
-    "old_price": 20000,
-    "is_offer": true
+    "dimensions_en": "Table: W 160 × D 85 × H 93 cm\nChair (×4): W 57 × D 50 × H 94.6 cm"
   },
   {
     "id": 21,
     "name": "طقم ماجستي",
     "price": 29520,
-    "is_offer": true,
     "category": "حديد",
     "category_id": 1,
     "is_active": true,
@@ -809,8 +784,7 @@
       }
     ],
     "dimensions": "الركنة: عرض 310 × عمق 73 × ارتفاع 76 سم\nالكرسي: عرض 72 × عمق 73 × ارتفاع 76 سم\nترابيزة السفرة: عرض 180 × عمق 80 × ارتفاع 66.5 سم",
-    "dimensions_en": "Corner sofa: W 310 × D 73 × H 76 cm\nArmchair: W 72 × D 73 × H 76 cm\nDining table: W 180 × D 80 × H 66.5 cm",
-    "old_price": 32800
+    "dimensions_en": "Corner sofa: W 310 × D 73 × H 76 cm\nArmchair: W 72 × D 73 × H 76 cm\nDining table: W 180 × D 80 × H 66.5 cm"
   },
   {
     "id": 22,
@@ -856,7 +830,6 @@
     "feed_title_en": "Set Orion | EGP 29,700",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p22-set-orion",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/efd380584a39-480.webp",
@@ -872,8 +845,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 193 × عمق 66 × ارتفاع 81 سم\nالكنبة 2 مقعد: عرض 135 × عمق 66 × ارتفاع 81 سم\nالكرسي: عرض 74 × عمق 66 × ارتفاع 81 سم\nالترابيزة: عرض 109 × عمق 64 × ارتفاع 41 سم",
-    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\n2-seat sofa: W 135 × D 66 × H 81 cm\nChair: W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm",
-    "old_price": 33000
+    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\n2-seat sofa: W 135 × D 66 × H 81 cm\nChair: W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm"
   },
   {
     "id": 23,
@@ -920,7 +892,6 @@
     "feed_title_en": "Set Eco | EGP 23,400",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p23-set-eco",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/2e8256988565-480.webp",
@@ -936,8 +907,7 @@
       }
     ],
     "dimensions": "الركنة: عرض 310 × عمق 73 × ارتفاع 76 سم\nالكرسي: عرض 72 × عمق 73 × ارتفاع 76 سم\nترابيزة السفرة: عرض 180 × عمق 80 × ارتفاع 66.5 سم",
-    "dimensions_en": "Corner sofa: W 310 × D 73 × H 76 cm\nArmchair: W 72 × D 73 × H 76 cm\nDining table: W 180 × D 80 × H 66.5 cm",
-    "old_price": 26000
+    "dimensions_en": "Corner sofa: W 310 × D 73 × H 76 cm\nArmchair: W 72 × D 73 × H 76 cm\nDining table: W 180 × D 80 × H 66.5 cm"
   },
   {
     "id": 24,
@@ -983,7 +953,6 @@
     "feed_title_en": "Set Roof King | EGP 32,400",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p24-set-roof-king",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/6809d594a173-480.webp",
@@ -995,14 +964,12 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 193 × عمق 66 × ارتفاع 81 سم\nالكرسي (×4): عرض 74 × عمق 66 × ارتفاع 81 سم\nالترابيزة: عرض 109 × عمق 64 × ارتفاع 41 سم\nالبف: عرض 50 × عمق 50 × ارتفاع 40 سم",
-    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\nChair (×4): W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm\nPouf: W 50 × D 50 × H 40 cm",
-    "old_price": 36000
+    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\nChair (×4): W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm\nPouf: W 50 × D 50 × H 40 cm"
   },
   {
     "id": 25,
     "name": "طقم روف كينج بلاس",
     "price": 32400,
-    "is_offer": true,
     "category": "حديد",
     "category_id": 1,
     "is_active": true,
@@ -1058,8 +1025,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 193 × عمق 66 × ارتفاع 81 سم\nالكرسي (×4): عرض 74 × عمق 66 × ارتفاع 81 سم\nالترابيزة: عرض 109 × عمق 64 × ارتفاع 41 سم\nالبف: عرض 50 × عمق 50 × ارتفاع 40 سم",
-    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\nChair (×4): W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm\nPouf: W 50 × D 50 × H 40 cm",
-    "old_price": 36000
+    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\nChair (×4): W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm\nPouf: W 50 × D 50 × H 40 cm"
   },
   {
     "id": 26,
@@ -1107,7 +1073,6 @@
     "feed_title_en": "Set Duo | EGP 9,000",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p26-set-duo",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/f52b742f87f8-480.webp",
@@ -1123,8 +1088,7 @@
       }
     ],
     "dimensions": "الكرسي: عرض 96 × عمق 87.5 × ارتفاع 67 سم\nالترابيزة: عرض 60 × عمق 60 × ارتفاع 45 سم",
-    "dimensions_en": "Chair: W 96 × D 87.5 × H 67 cm\nTable: W 60 × D 60 × H 45 cm",
-    "old_price": 10000
+    "dimensions_en": "Chair: W 96 × D 87.5 × H 67 cm\nTable: W 60 × D 60 × H 45 cm"
   },
   {
     "id": 27,
@@ -1171,7 +1135,6 @@
     "feed_title_en": "Set City | EGP 18,900",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p27-set-city",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/80f2fcfd5f26-480.webp",
@@ -1183,8 +1146,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 206 × عمق 71 × ارتفاع 69 سم\nالكرسي: عرض 79 × عمق 71 × ارتفاع 69 سم\nالترابيزة: عرض 119 × عمق 66 × ارتفاع 43 سم",
-    "dimensions_en": "3-seat sofa: W 206 × D 71 × H 69 cm\nChair: W 79 × D 71 × H 69 cm\nTable: W 119 × D 66 × H 43 cm",
-    "old_price": 21000
+    "dimensions_en": "3-seat sofa: W 206 × D 71 × H 69 cm\nChair: W 79 × D 71 × H 69 cm\nTable: W 119 × D 66 × H 43 cm"
   },
   {
     "id": 28,
@@ -1230,7 +1192,6 @@
     "feed_title_en": "Set Grand | EGP 31,500",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p28-set-grand",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/836bb068244d-480.webp",
@@ -1246,8 +1207,7 @@
       }
     ],
     "dimensions": "الركنة: 180 + 180 سم · عمق 70 · ارتفاع 80 سم\nترابيزة السفرة: عرض 140 × ارتفاع 75 سم",
-    "dimensions_en": "Corner: 180 + 180 cm · D 70 · H 80 cm\nDining table: W 140 × H 75 cm",
-    "old_price": 35000
+    "dimensions_en": "Corner: 180 + 180 cm · D 70 · H 80 cm\nDining table: W 140 × H 75 cm"
   },
   {
     "id": 31,
@@ -1295,7 +1255,6 @@
     "feed_title_en": "Set Oak | EGP 16,200",
     "category_slug_en": "metal-and-wood-outdoor-furniture",
     "slug_en": "p31-set-oak",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/24d2388f68ae-480.webp",
@@ -1307,8 +1266,7 @@
       }
     ],
     "dimensions": "الكرسي: عرض 69.9 × عمق 64.8 × ارتفاع 66 سم\nالترابيزة: عرض 106.7 × ارتفاع 76.2 سم",
-    "dimensions_en": "Chair: W 69.9 × D 64.8 × H 66 cm\nTable: W 106.7 × H 76.2 cm",
-    "old_price": 18000
+    "dimensions_en": "Chair: W 69.9 × D 64.8 × H 66 cm\nTable: W 106.7 × H 76.2 cm"
   },
   {
     "id": 32,
@@ -1354,7 +1312,6 @@
     "feed_title_en": "Set Nature Compact | EGP 12,600",
     "category_slug_en": "metal-and-wood-outdoor-furniture",
     "slug_en": "p32-set-nature-compact",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/c09a8b377bbd-480.webp",
@@ -1366,8 +1323,7 @@
       }
     ],
     "dimensions": "الكنبة 2 مقعد: عرض 139 × عمق 67 × ارتفاع 69.5 سم\nالكرسي: عرض 73 × عمق 67 × ارتفاع 69.5 سم\nالترابيزة: عرض 100 × عمق 55 × ارتفاع 40.5 سم",
-    "dimensions_en": "2-seat sofa: W 139 × D 67 × H 69.5 cm\nChair: W 73 × D 67 × H 69.5 cm\nTable: W 100 × D 55 × H 40.5 cm",
-    "old_price": 14000
+    "dimensions_en": "2-seat sofa: W 139 × D 67 × H 69.5 cm\nChair: W 73 × D 67 × H 69.5 cm\nTable: W 100 × D 55 × H 40.5 cm"
   },
   {
     "id": 33,
@@ -1416,7 +1372,6 @@
     "feed_title_en": "Set Nature Plus | EGP 15,300",
     "category_slug_en": "metal-and-wood-outdoor-furniture",
     "slug_en": "p33-set-nature-plus",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/f5cab045eea8-480.webp",
@@ -1428,8 +1383,7 @@
       }
     ],
     "dimensions": "الكنبة 2 مقعد: عرض 130 × عمق 75 × ارتفاع 90 سم\nالكرسي: عرض 74 × عمق 70 × ارتفاع 90 سم\nالترابيزة: عرض 90 × عمق 60 × ارتفاع 40 سم",
-    "dimensions_en": "2-seat sofa: W 130 × D 75 × H 90 cm\nChair: W 74 × D 70 × H 90 cm\nTable: W 90 × D 60 × H 40 cm",
-    "old_price": 17000
+    "dimensions_en": "2-seat sofa: W 130 × D 75 × H 90 cm\nChair: W 74 × D 70 × H 90 cm\nTable: W 90 × D 60 × H 40 cm"
   },
   {
     "id": 34,
@@ -1476,7 +1430,6 @@
     "feed_title_en": "Set Aqua Vega | EGP 16,200",
     "category_slug_en": "metal-and-wood-outdoor-furniture",
     "slug_en": "p34-set-aqua-vega",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/bd7f7c7df9d3-480.webp",
@@ -1492,8 +1445,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 200 × عمق 70 × ارتفاع 70 سم\nالكرسي: عرض 70 × عمق 70 × ارتفاع 70 سم\nالترابيزة: عرض 110 × عمق 60 سم",
-    "dimensions_en": "3-seat sofa: W 200 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 110 × D 60 cm",
-    "old_price": 18000
+    "dimensions_en": "3-seat sofa: W 200 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 110 × D 60 cm"
   },
   {
     "id": 35,
@@ -1540,7 +1492,6 @@
     "feed_title_en": "Set Sand | EGP 17,550",
     "category_slug_en": "metal-and-wood-outdoor-furniture",
     "slug_en": "p35-set-sand",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/8ddad6fb7b78-480.webp",
@@ -1556,8 +1507,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 200 × عمق 70 × ارتفاع 70 سم\nالكرسي: عرض 70 × عمق 70 × ارتفاع 70 سم\nالترابيزة: عرض 90 × عمق 60 سم",
-    "dimensions_en": "3-seat sofa: W 200 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 90 × D 60 cm",
-    "old_price": 19500
+    "dimensions_en": "3-seat sofa: W 200 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 90 × D 60 cm"
   },
   {
     "id": 36,
@@ -1619,9 +1569,7 @@
       }
     ],
     "dimensions": "الكنبة 2 مقعد: عرض 120 × عمق 65 × ارتفاع 75 سم\nالكرسي: عرض 64 × عمق 65 × ارتفاع 75 سم\nالترابيزة: عرض 89 × عمق 56 × ارتفاع 42 سم",
-    "dimensions_en": "2-seat sofa: W 120 × D 65 × H 75 cm\nChair: W 64 × D 65 × H 75 cm\nTable: W 89 × D 56 × H 42 cm",
-    "old_price": 17500,
-    "is_offer": true
+    "dimensions_en": "2-seat sofa: W 120 × D 65 × H 75 cm\nChair: W 64 × D 65 × H 75 cm\nTable: W 89 × D 56 × H 42 cm"
   },
   {
     "id": 37,
@@ -1667,7 +1615,6 @@
     "feed_title_en": "Set Atlantis | EGP 23,400",
     "category_slug_en": "metal-and-wood-outdoor-furniture",
     "slug_en": "p37-set-atlantis",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/374878178692-480.webp",
@@ -1683,8 +1630,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 193 × عمق 66 × ارتفاع 81 سم\nالكنبة 2 مقعد: عرض 135 × عمق 66 × ارتفاع 81 سم\nالكرسي: عرض 74 × عمق 66 × ارتفاع 81 سم\nالترابيزة: عرض 109 × عمق 64 × ارتفاع 41 سم",
-    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\n2-seat sofa: W 135 × D 66 × H 81 cm\nChair: W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm",
-    "old_price": 26000
+    "dimensions_en": "3-seat sofa: W 193 × D 66 × H 81 cm\n2-seat sofa: W 135 × D 66 × H 81 cm\nChair: W 74 × D 66 × H 81 cm\nTable: W 109 × D 64 × H 41 cm"
   },
   {
     "id": 38,
@@ -1746,9 +1692,7 @@
       }
     ],
     "dimensions": "الركنة: 220 + 220 سم · عمق 67 · ارتفاع 70 سم",
-    "dimensions_en": "Corner: 220 + 220 cm · D 67 · H 70 cm",
-    "old_price": 24000,
-    "is_offer": true
+    "dimensions_en": "Corner: 220 + 220 cm · D 67 · H 70 cm"
   },
   {
     "id": 39,
@@ -1807,9 +1751,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 190 × عمق 75 × ارتفاع 90 سم\nالكنبة 2 مقعد: عرض 130 × عمق 75 × ارتفاع 90 سم\nالكرسي: عرض 74 × عمق 70 × ارتفاع 90 سم",
-    "dimensions_en": "3-seat sofa: W 190 × D 75 × H 90 cm\n2-seat sofa: W 130 × D 75 × H 90 cm\nChair: W 74 × D 70 × H 90 cm",
-    "old_price": 33000,
-    "is_offer": true
+    "dimensions_en": "3-seat sofa: W 190 × D 75 × H 90 cm\n2-seat sofa: W 130 × D 75 × H 90 cm\nChair: W 74 × D 70 × H 90 cm"
   },
   {
     "id": 40,
@@ -1868,9 +1810,7 @@
       }
     ],
     "dimensions": "الركنة: 280 + 350 سم · عمق 80 سم\nالكرسي: عرض 75 × عمق 68 × ارتفاع 70 سم\nالترابيزة: عرض 140 × عمق 70 × ارتفاع 40 سم",
-    "dimensions_en": "Corner: 280 + 350 cm · D 80 cm\nChair: W 75 × D 68 × H 70 cm\nTable: W 140 × D 70 × H 40 cm",
-    "old_price": 29900,
-    "is_offer": true
+    "dimensions_en": "Corner: 280 + 350 cm · D 80 cm\nChair: W 75 × D 68 × H 70 cm\nTable: W 140 × D 70 × H 40 cm"
   },
   {
     "id": 41,
@@ -1922,9 +1862,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 185 × عمق 66 × ارتفاع 64 سم\nالكنبة 2 مقعد: عرض 127 × عمق 66 × ارتفاع 64 سم\nالكرسي: عرض 71 × عمق 66 × ارتفاع 64 سم\nالترابيزة: عرض 112 × عمق 72 × ارتفاع 66 سم",
-    "dimensions_en": "3-seat sofa: W 185 × D 66 × H 64 cm\n2-seat sofa: W 127 × D 66 × H 64 cm\nChair: W 71 × D 66 × H 64 cm\nTable: W 112 × D 72 × H 66 cm",
-    "old_price": 33000,
-    "is_offer": true
+    "dimensions_en": "3-seat sofa: W 185 × D 66 × H 64 cm\n2-seat sofa: W 127 × D 66 × H 64 cm\nChair: W 71 × D 66 × H 64 cm\nTable: W 112 × D 72 × H 66 cm"
   },
   {
     "id": 42,
@@ -1984,9 +1922,7 @@
         "src": "/assets/images/optimized/b5162c9a2c4d.webp",
         "width": 1200
       }
-    ],
-    "old_price": 2500,
-    "is_offer": true
+    ]
   },
   {
     "id": 43,
@@ -2042,9 +1978,7 @@
         "src": "/assets/images/optimized/1a8dff46e774.webp",
         "width": 894
       }
-    ],
-    "old_price": 2500,
-    "is_offer": true
+    ]
   },
   {
     "id": 44,
@@ -2104,9 +2038,7 @@
         "src": "/assets/images/optimized/1a9c52c9a38e.webp",
         "width": 1440
       }
-    ],
-    "old_price": 2500,
-    "is_offer": true
+    ]
   },
   {
     "id": 45,
@@ -2166,9 +2098,7 @@
         "src": "/assets/images/optimized/51ac7ad5f9c7.webp",
         "width": 1300
       }
-    ],
-    "old_price": 2499,
-    "is_offer": true
+    ]
   },
   {
     "id": 46,
@@ -2224,9 +2154,7 @@
         "src": "/assets/images/optimized/55d4fbab41bb.webp",
         "width": 700
       }
-    ],
-    "old_price": 2200,
-    "is_offer": true
+    ]
   },
   {
     "id": 47,
@@ -2282,9 +2210,7 @@
         "src": "/assets/images/optimized/2f3fdd9549e0.webp",
         "width": 500
       }
-    ],
-    "old_price": 2800,
-    "is_offer": true
+    ]
   },
   {
     "id": 48,
@@ -2340,9 +2266,7 @@
         "src": "/assets/images/optimized/659953a8fcab.webp",
         "width": 558
       }
-    ],
-    "old_price": 3200,
-    "is_offer": true
+    ]
   },
   {
     "id": 49,
@@ -2402,9 +2326,7 @@
         "src": "/assets/images/optimized/45f4f8f686be.webp",
         "width": 1000
       }
-    ],
-    "old_price": 3500,
-    "is_offer": true
+    ]
   },
   {
     "id": 50,
@@ -2465,9 +2387,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 200 × عمق 70 سم\nالكرسي: عرض 70 × عمق 70 سم\nالترابيزة: عرض 130 × عمق 80 سم\nالبف: عرض 40 × عمق 40 سم",
-    "dimensions_en": "Sofa: W 200 × D 70 cm\nChair: W 70 × D 70 cm\nTable: W 130 × D 80 cm\nPouf: W 40 × D 40 cm",
-    "old_price": 30000,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 200 × D 70 cm\nChair: W 70 × D 70 cm\nTable: W 130 × D 80 cm\nPouf: W 40 × D 40 cm"
   },
   {
     "id": 51,
@@ -2524,9 +2444,7 @@
       }
     ],
     "dimensions": "الكنبة 3 مقعد: عرض 204 × ارتفاع 62.5 سم\nالكنبة 2 مقعد: عرض 142 × ارتفاع 62.5 سم\nالكرسي: عرض 80 × عمق 70 × ارتفاع 67.6 سم\nالترابيزة: عرض 100 × عمق 60 × ارتفاع 39.9 سم",
-    "dimensions_en": "3-seat sofa: W 204 × H 62.5 cm\n2-seat sofa: W 142 × H 62.5 cm\nChair: W 80 × D 70 × H 67.6 cm\nTable: W 100 × D 60 × H 39.9 cm",
-    "old_price": 30000,
-    "is_offer": true
+    "dimensions_en": "3-seat sofa: W 204 × H 62.5 cm\n2-seat sofa: W 142 × H 62.5 cm\nChair: W 80 × D 70 × H 67.6 cm\nTable: W 100 × D 60 × H 39.9 cm"
   },
   {
     "id": 52,
@@ -2588,9 +2506,7 @@
       }
     ],
     "dimensions": "الركنة: 180 + 140 سم · عمق 70 سم\nالترابيزة: عرض 70 × عمق 40 سم",
-    "dimensions_en": "Corner: 180 + 140 cm · D 70 cm\nTable: W 70 × D 40 cm",
-    "old_price": 18000,
-    "is_offer": true
+    "dimensions_en": "Corner: 180 + 140 cm · D 70 cm\nTable: W 70 × D 40 cm"
   },
   {
     "id": 53,
@@ -2648,15 +2564,12 @@
       }
     ],
     "dimensions": "الركنة: الجنب الطويل 400 سم + الجنب التاني 160 سم · عمق 80 سم\nالترابيزة: عرض 160 × عمق 80 سم",
-    "dimensions_en": "Corner: long side 400 cm + short side 160 cm · D 80 cm\nTable: W 160 × D 80 cm",
-    "old_price": 40000,
-    "is_offer": true
+    "dimensions_en": "Corner: long side 400 cm + short side 160 cm · D 80 cm\nTable: W 160 × D 80 cm"
   },
   {
     "id": 54,
     "name": "طقم دوبار كومباكت",
     "price": 13050,
-    "is_offer": true,
     "category": "دوبار",
     "category_id": 8,
     "is_active": true,
@@ -2710,8 +2623,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 130 سم\nالكرسي: عرض 65 سم\nالترابيزة: عرض 90 × عمق 60 سم",
-    "dimensions_en": "Sofa: W 130 cm\nChair: W 65 cm\nTable: W 90 × D 60 cm",
-    "old_price": 14500
+    "dimensions_en": "Sofa: W 130 cm\nChair: W 65 cm\nTable: W 90 × D 60 cm"
   },
   {
     "id": 55,
@@ -2773,9 +2685,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 130 سم\nالكرسي: عرض 65 × عمق 60 سم\nالترابيزة: عرض 90 × عمق 60 سم",
-    "dimensions_en": "Sofa: W 130 cm\nChair: W 65 × D 60 cm\nTable: W 90 × D 60 cm",
-    "old_price": 15000,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 130 cm\nChair: W 65 × D 60 cm\nTable: W 90 × D 60 cm"
   },
   {
     "id": 56,
@@ -2837,9 +2747,7 @@
       }
     ],
     "dimensions": "الكنبة (×2): عرض 200 سم\nالكرسي: عرض 70 سم\nالترابيزة: عرض 90 × عمق 60 سم",
-    "dimensions_en": "Sofa (×2): W 200 cm\nChair: W 70 cm\nTable: W 90 × D 60 cm",
-    "old_price": 27000,
-    "is_offer": true
+    "dimensions_en": "Sofa (×2): W 200 cm\nChair: W 70 cm\nTable: W 90 × D 60 cm"
   },
   {
     "id": 57,
@@ -2902,9 +2810,7 @@
       }
     ],
     "dimensions": "الضلع 2 مقعد: 120 سم · الضلع 3 مقعد: 180 سم · الترابيزة: 60 × 90 سم",
-    "dimensions_en": "2-seat side: 120 cm · 3-seat side: 180 cm · Table: 60 × 90 cm",
-    "old_price": 20000,
-    "is_offer": true
+    "dimensions_en": "2-seat side: 120 cm · 3-seat side: 180 cm · Table: 60 × 90 cm"
   },
   {
     "id": 58,
@@ -2950,7 +2856,6 @@
     "feed_title_en": "Rope Set Grand | EGP 22,050",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p58-rope-set-grand",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/5a4bef6f46c2-480.webp",
@@ -2962,8 +2867,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 180 × عمق 70 سم\nالكرسي: عرض 70 × عمق 70 سم",
-    "dimensions_en": "Sofa: W 180 × D 70 cm\nChair: W 70 × D 70 cm",
-    "old_price": 24500
+    "dimensions_en": "Sofa: W 180 × D 70 cm\nChair: W 70 × D 70 cm"
   },
   {
     "id": 59,
@@ -3012,7 +2916,6 @@
     "feed_title_en": "Rope Set Storm | EGP 13,050",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p59-rope-set-storm",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/240b97646c0c-480.webp",
@@ -3024,8 +2927,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 120 × عمق 60 × ارتفاع 85 سم\nالكرسي: عرض 55 × عمق 55 × ارتفاع 70 سم\nالترابيزة: عرض 80 × عمق 50 × ارتفاع 40 سم",
-    "dimensions_en": "Sofa: W 120 × D 60 × H 85 cm\nChair: W 55 × D 55 × H 70 cm\nTable: W 80 × D 50 × H 40 cm",
-    "old_price": 14500
+    "dimensions_en": "Sofa: W 120 × D 60 × H 85 cm\nChair: W 55 × D 55 × H 70 cm\nTable: W 80 × D 50 × H 40 cm"
   },
   {
     "id": 60,
@@ -3075,7 +2977,6 @@
     "feed_title_en": "Rope Set Blanche | EGP 13,050",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p60-rope-set-blanche",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/db57806bf353-480.webp",
@@ -3087,8 +2988,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 120 × عمق 60 × ارتفاع 85 سم\nالكرسي: عرض 55 × عمق 55 × ارتفاع 70 سم\nالترابيزة: عرض 80 × عمق 50 × ارتفاع 40 سم",
-    "dimensions_en": "Sofa: W 120 × D 60 × H 85 cm\nChair: W 55 × D 55 × H 70 cm\nTable: W 80 × D 50 × H 40 cm",
-    "old_price": 14500
+    "dimensions_en": "Sofa: W 120 × D 60 × H 85 cm\nChair: W 55 × D 55 × H 70 cm\nTable: W 80 × D 50 × H 40 cm"
   },
   {
     "id": 61,
@@ -3135,7 +3035,6 @@
     "feed_title_en": "Rope Set Indigo | EGP 13,950",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p61-rope-set-indigo",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/6381d7c481aa-480.webp",
@@ -3151,8 +3050,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 180 × عمق 65 × ارتفاع 65 سم\nالكرسي: عرض 65 × عمق 65 × ارتفاع 65 سم",
-    "dimensions_en": "Sofa: W 180 × D 65 × H 65 cm\nChair: W 65 × D 65 × H 65 cm",
-    "old_price": 15500
+    "dimensions_en": "Sofa: W 180 × D 65 × H 65 cm\nChair: W 65 × D 65 × H 65 cm"
   },
   {
     "id": 62,
@@ -3216,9 +3114,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 180 × عمق 55 × ارتفاع 70 سم\nالكرسي: عرض 55 × عمق 55 × ارتفاع 70 سم\nالترابيزة: عرض 80 × عمق 50 × ارتفاع 40 سم",
-    "dimensions_en": "Sofa: W 180 × D 55 × H 70 cm\nChair: W 55 × D 55 × H 70 cm\nTable: W 80 × D 50 × H 40 cm",
-    "old_price": 15700,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 180 × D 55 × H 70 cm\nChair: W 55 × D 55 × H 70 cm\nTable: W 80 × D 50 × H 40 cm"
   },
   {
     "id": 63,
@@ -3280,9 +3176,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 180 × عمق 65 × ارتفاع 65 سم\nالكرسي: عرض 65 × عمق 65 سم",
-    "dimensions_en": "Sofa: W 180 × D 65 × H 65 cm\nChair: W 65 × D 65 cm",
-    "old_price": 15300,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 180 × D 65 × H 65 cm\nChair: W 65 × D 65 cm"
   },
   {
     "id": 64,
@@ -3328,7 +3222,6 @@
     "feed_title_en": "Rope Chair Olive | EGP 2,700",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p64-rope-chair-olive",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/9a25ff412fe9-480.webp",
@@ -3344,8 +3237,7 @@
       }
     ],
     "dimensions": "الكرسي: عرض 67 × عمق 55 × ارتفاع 73 سم",
-    "dimensions_en": "Chair: W 67 × D 55 × H 73 cm",
-    "old_price": 3000
+    "dimensions_en": "Chair: W 67 × D 55 × H 73 cm"
   },
   {
     "id": 65,
@@ -3394,7 +3286,6 @@
     "feed_title_en": "Set 2 Rope Chair | EGP 6,300",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p65-set-2-rope-chair",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/15b1f2b07718-480.webp",
@@ -3406,8 +3297,7 @@
       }
     ],
     "dimensions": "الكرسي: عرض 55 × عمق 55 × ارتفاع 70 سم",
-    "dimensions_en": "Chair: W 55 × D 55 × H 70 cm",
-    "old_price": 7000
+    "dimensions_en": "Chair: W 55 × D 55 × H 70 cm"
   },
   {
     "id": 67,
@@ -3469,9 +3359,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 120 × عمق 60 سم\nالكرسي: عرض 60 × عمق 60 سم\nالترابيزة: عرض 60 × عمق 40 سم",
-    "dimensions_en": "Sofa: W 120 × D 60 cm\nChair: W 60 × D 60 cm\nTable: W 60 × D 40 cm",
-    "old_price": 13000,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 120 × D 60 cm\nChair: W 60 × D 60 cm\nTable: W 60 × D 40 cm"
   },
   {
     "id": 68,
@@ -3527,9 +3415,7 @@
         "src": "/assets/images/optimized/887850af0ef5.webp",
         "width": 540
       }
-    ],
-    "old_price": 5500,
-    "is_offer": true
+    ]
   },
   {
     "id": 69,
@@ -3585,15 +3471,12 @@
         "src": "/assets/images/optimized/bfa829fcc24e.webp",
         "width": 736
       }
-    ],
-    "old_price": 5000,
-    "is_offer": true
+    ]
   },
   {
     "id": 70,
     "name": "مرجيحة دويتو راتان",
     "price": 6637,
-    "is_offer": true,
     "category": "مراجيح",
     "category_id": 6,
     "is_active": true,
@@ -3643,8 +3526,7 @@
         "src": "/assets/images/optimized/9a994c11b85d.webp",
         "width": 650
       }
-    ],
-    "old_price": 7375
+    ]
   },
   {
     "id": 71,
@@ -3700,9 +3582,7 @@
         "src": "/assets/images/optimized/ffab99e56320.webp",
         "width": 736
       }
-    ],
-    "old_price": 5500,
-    "is_offer": true
+    ]
   },
   {
     "id": 72,
@@ -3758,9 +3638,7 @@
         "src": "/assets/images/optimized/5de402f90886.webp",
         "width": 768
       }
-    ],
-    "old_price": 5000,
-    "is_offer": true
+    ]
   },
   {
     "id": 73,
@@ -3819,9 +3697,7 @@
         "src": "/assets/images/optimized/c6d04057bedb.webp",
         "width": 1000
       }
-    ],
-    "old_price": 8500,
-    "is_offer": true
+    ]
   },
   {
     "id": 74,
@@ -3876,9 +3752,7 @@
         "src": "/assets/images/optimized/9a994c11b85d.webp",
         "width": 650
       }
-    ],
-    "old_price": 8500,
-    "is_offer": true
+    ]
   },
   {
     "id": 230,
@@ -3924,7 +3798,6 @@
     "feed_title_en": "3-Person Metal Swing – Black and Grey | EGP 13,500",
     "category_slug_en": "outdoor-swings",
     "slug_en": "p230-3-person-metal-swing-black-and-grey",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/795edad3726c-480.webp",
@@ -3940,8 +3813,7 @@
       }
     ],
     "dimensions": "الكنبة 160 سم · العرض الخارجي 200 سم · العمق 70 سم",
-    "dimensions_en": "Seat 160 cm · Overall width 200 cm · Depth 70 cm",
-    "old_price": 15000
+    "dimensions_en": "Seat 160 cm · Overall width 200 cm · Depth 70 cm"
   },
   {
     "id": 231,
@@ -3987,7 +3859,6 @@
     "feed_title_en": "3-Person Metal Swing – Black and Beige | EGP 13,500",
     "category_slug_en": "outdoor-swings",
     "slug_en": "p231-3-person-metal-swing-black-and-beige",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/8a59c889a31b-480.webp",
@@ -4003,8 +3874,7 @@
       }
     ],
     "dimensions": "الكنبة 160 سم · العرض الخارجي 200 سم · العمق 70 سم",
-    "dimensions_en": "Seat 160 cm · Overall width 200 cm · Depth 70 cm",
-    "old_price": 15000
+    "dimensions_en": "Seat 160 cm · Overall width 200 cm · Depth 70 cm"
   },
   {
     "id": 232,
@@ -4050,7 +3920,6 @@
     "feed_title_en": "3-Person Metal Swing – White and Beige | EGP 13,500",
     "category_slug_en": "outdoor-swings",
     "slug_en": "p232-3-person-metal-swing-white-and-beige",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/5acbec8117ec-480.webp",
@@ -4066,8 +3935,7 @@
       }
     ],
     "dimensions": "الكنبة 160 سم · العرض الخارجي 200 سم · العمق 70 سم",
-    "dimensions_en": "Seat 160 cm · Overall width 200 cm · Depth 70 cm",
-    "old_price": 15000
+    "dimensions_en": "Seat 160 cm · Overall width 200 cm · Depth 70 cm"
   },
   {
     "id": 90,
@@ -4127,9 +3995,7 @@
         "src": "/assets/images/optimized/9d52444c6613.webp",
         "width": 1440
       }
-    ],
-    "old_price": 22000,
-    "is_offer": true
+    ]
   },
   {
     "id": 91,
@@ -4185,9 +4051,7 @@
         "src": "/assets/images/optimized/b1f8d58913ca.webp",
         "width": 799
       }
-    ],
-    "old_price": 15000,
-    "is_offer": true
+    ]
   },
   {
     "id": 92,
@@ -4243,9 +4107,7 @@
         "src": "/assets/images/optimized/b58b6324fab1.webp",
         "width": 800
       }
-    ],
-    "old_price": 21000,
-    "is_offer": true
+    ]
   },
   {
     "id": 93,
@@ -4301,9 +4163,7 @@
         "src": "/assets/images/optimized/c84299fdbdb4.webp",
         "width": 600
       }
-    ],
-    "old_price": 15000,
-    "is_offer": true
+    ]
   },
   {
     "id": 94,
@@ -4355,9 +4215,7 @@
         "src": "/assets/images/optimized/3287ade198e7.webp",
         "width": 450
       }
-    ],
-    "old_price": 25000,
-    "is_offer": true
+    ]
   },
   {
     "id": 95,
@@ -4417,9 +4275,7 @@
         "src": "/assets/images/optimized/3fc37cf34097.webp",
         "width": 1080
       }
-    ],
-    "old_price": 20000,
-    "is_offer": true
+    ]
   },
   {
     "id": 96,
@@ -4479,9 +4335,7 @@
         "src": "/assets/images/optimized/85ea5d3162b2.webp",
         "width": 1080
       }
-    ],
-    "old_price": 20000,
-    "is_offer": true
+    ]
   },
   {
     "id": 97,
@@ -4537,9 +4391,7 @@
         "src": "/assets/images/optimized/373ceb00f16e.webp",
         "width": 735
       }
-    ],
-    "old_price": 22000,
-    "is_offer": true
+    ]
   },
   {
     "id": 98,
@@ -4594,9 +4446,7 @@
         "src": "/assets/images/optimized/c802e9f98890.webp",
         "width": 640
       }
-    ],
-    "old_price": 20000,
-    "is_offer": true
+    ]
   },
   {
     "id": 99,
@@ -4656,9 +4506,7 @@
         "src": "/assets/images/optimized/104a9d395beb.webp",
         "width": 1200
       }
-    ],
-    "old_price": 30000,
-    "is_offer": true
+    ]
   },
   {
     "id": 201,
@@ -4714,9 +4562,7 @@
         "src": "/assets/images/optimized/6053b6e8c251.webp",
         "width": 894
       }
-    ],
-    "old_price": 6000,
-    "is_offer": true
+    ]
   },
   {
     "id": 202,
@@ -4781,9 +4627,7 @@
       }
     ],
     "dimensions": "الكرسي: عرض 72 × عمق 65 × ارتفاع 65 سم\nالترابيزة: عرض 65 × عمق 65 × ارتفاع 37 سم\nالبف: عرض 65 × عمق 65 × ارتفاع 65 سم",
-    "dimensions_en": "Chair: W 72 × D 65 × H 65 cm\nTable: W 65 × D 65 × H 37 cm\nPouf: W 65 × D 65 × H 65 cm",
-    "old_price": 25000,
-    "is_offer": true
+    "dimensions_en": "Chair: W 72 × D 65 × H 65 cm\nTable: W 65 × D 65 × H 37 cm\nPouf: W 65 × D 65 × H 65 cm"
   },
   {
     "id": 203,
@@ -4846,9 +4690,7 @@
       }
     ],
     "dimensions": "الكرسي: عرض 51 × عمق 60 × ارتفاع 83 سم",
-    "dimensions_en": "Chair: W 51 × D 60 × H 83 cm",
-    "old_price": 8500,
-    "is_offer": true
+    "dimensions_en": "Chair: W 51 × D 60 × H 83 cm"
   },
   {
     "id": 204,
@@ -4911,9 +4753,7 @@
       }
     ],
     "dimensions": "الركنة U: عرض 330 × عمق 267 × ارتفاع 74 سم\nالبف: ارتفاع 45 سم",
-    "dimensions_en": "U corner: W 330 × D 267 × H 74 cm\nPouf: H 45 cm",
-    "old_price": 24500,
-    "is_offer": true
+    "dimensions_en": "U corner: W 330 × D 267 × H 74 cm\nPouf: H 45 cm"
   },
   {
     "id": 205,
@@ -4973,9 +4813,7 @@
         "src": "/assets/images/optimized/b84336ba1dd7.webp",
         "width": 1000
       }
-    ],
-    "old_price": 17000,
-    "is_offer": true
+    ]
   },
   {
     "id": 206,
@@ -5031,9 +4869,7 @@
         "src": "/assets/images/optimized/b079868dbc15.webp",
         "width": 600
       }
-    ],
-    "old_price": 23000,
-    "is_offer": true
+    ]
   },
   {
     "id": 207,
@@ -5095,9 +4931,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 140 × عمق 75 × ارتفاع 70 سم\nالترابيزة: عرض 80 × عمق 60 × ارتفاع 45 سم",
-    "dimensions_en": "Sofa: W 140 × D 75 × H 70 cm\nTable: W 80 × D 60 × H 45 cm",
-    "old_price": 13500,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 140 × D 75 × H 70 cm\nTable: W 80 × D 60 × H 45 cm"
   },
   {
     "id": 208,
@@ -5160,9 +4994,7 @@
       }
     ],
     "dimensions": "الكنبة: عرض 200 × عمق 70 × ارتفاع 70 سم\nالكرسي: عرض 70 × عمق 70 × ارتفاع 70 سم\nالترابيزة: عرض 90 × عمق 60 × ارتفاع 60 سم",
-    "dimensions_en": "Sofa: W 200 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 90 × D 60 × H 60 cm",
-    "old_price": 15500,
-    "is_offer": true
+    "dimensions_en": "Sofa: W 200 × D 70 × H 70 cm\nChair: W 70 × D 70 × H 70 cm\nTable: W 90 × D 60 × H 60 cm"
   },
   {
     "id": 209,
@@ -5218,9 +5050,7 @@
         "src": "/assets/images/optimized/37956a90ba3e.webp",
         "width": 640
       }
-    ],
-    "old_price": 19500,
-    "is_offer": true
+    ]
   },
   {
     "id": 210,
@@ -5276,9 +5106,7 @@
         "src": "/assets/images/optimized/3110294e4700.webp",
         "width": 960
       }
-    ],
-    "old_price": 28000,
-    "is_offer": true
+    ]
   },
   {
     "id": 213,
@@ -5336,9 +5164,7 @@
         "src": "/assets/images/optimized/2f50ee32d82b.webp",
         "width": 800
       }
-    ],
-    "old_price": 20000,
-    "is_offer": true
+    ]
   },
   {
     "id": 214,
@@ -5387,7 +5213,6 @@
     "feed_title_en": "Verdana Rope Lounge Set | EGP 16,650",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p214-verdana-rope-lounge-set",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/59cec00eee22-480.webp",
@@ -5401,8 +5226,7 @@
         "src": "/assets/images/optimized/59cec00eee22.webp",
         "width": 1400
       }
-    ],
-    "old_price": 18500
+    ]
   },
   {
     "id": 215,
@@ -5464,9 +5288,7 @@
         "src": "/assets/images/optimized/577fdf643b6a.webp",
         "width": 1280
       }
-    ],
-    "old_price": 19500,
-    "is_offer": true
+    ]
   },
   {
     "id": 216,
@@ -5528,9 +5350,7 @@
         "src": "/assets/images/optimized/369d0fbc3b01.webp",
         "width": 1195
       }
-    ],
-    "old_price": 23000,
-    "is_offer": true
+    ]
   },
   {
     "id": 217,
@@ -5579,7 +5399,6 @@
     "feed_title_en": "Terrazza 7-Seat Rope Lounge Set | EGP 21,600",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p217-terrazza-7-seat-rope-lounge-set",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/f303349087ab-480.webp",
@@ -5593,8 +5412,7 @@
         "src": "/assets/images/optimized/f303349087ab.webp",
         "width": 1440
       }
-    ],
-    "old_price": 24000
+    ]
   },
   {
     "id": 218,
@@ -5652,9 +5470,7 @@
         "src": "/assets/images/optimized/130e7245f1ba.webp",
         "width": 960
       }
-    ],
-    "old_price": 18000,
-    "is_offer": true
+    ]
   },
   {
     "id": 219,
@@ -5712,9 +5528,7 @@
         "src": "/assets/images/optimized/49f99a35a940.webp",
         "width": 864
       }
-    ],
-    "old_price": 20000,
-    "is_offer": true
+    ]
   },
   {
     "id": 220,
@@ -5764,7 +5578,6 @@
     "feed_title_en": "Alba 7-Seat Metal Lounge Set | EGP 24,750",
     "category_slug_en": "metal-outdoor-furniture",
     "slug_en": "p220-alba-7-seat-metal-lounge-set",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/443e181c1d67-480.webp",
@@ -5778,8 +5591,7 @@
         "src": "/assets/images/optimized/443e181c1d67.webp",
         "width": 1367
       }
-    ],
-    "old_price": 27500
+    ]
   },
   {
     "id": 221,
@@ -5841,9 +5653,7 @@
         "src": "/assets/images/optimized/04461a4eace7.webp",
         "width": 1080
       }
-    ],
-    "old_price": 30000,
-    "is_offer": true
+    ]
   },
   {
     "id": 222,
@@ -5905,9 +5715,7 @@
         "src": "/assets/images/optimized/72411558f19b.webp",
         "width": 1195
       }
-    ],
-    "old_price": 25000,
-    "is_offer": true
+    ]
   },
   {
     "id": 223,
@@ -5969,9 +5777,7 @@
         "src": "/assets/images/optimized/3a3c9f783675.webp",
         "width": 1080
       }
-    ],
-    "old_price": 32000,
-    "is_offer": true
+    ]
   },
   {
     "id": 224,
@@ -6033,9 +5839,7 @@
         "src": "/assets/images/optimized/c94c83a2ffed.webp",
         "width": 1195
       }
-    ],
-    "old_price": 40000,
-    "is_offer": true
+    ]
   },
   {
     "id": 225,
@@ -6097,9 +5901,7 @@
         "src": "/assets/images/optimized/84b871fc44df.webp",
         "width": 1440
       }
-    ],
-    "old_price": 50000,
-    "is_offer": true
+    ]
   },
   {
     "id": 226,
@@ -6149,7 +5951,6 @@
     "feed_title_en": "Bali Rope Bistro Set | EGP 11,700",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p226-bali-rope-bistro-set",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/45c08cfbc88a-480.webp",
@@ -6159,8 +5960,7 @@
         "src": "/assets/images/optimized/45c08cfbc88a.webp",
         "width": 689
       }
-    ],
-    "old_price": 13000
+    ]
   },
   {
     "id": 227,
@@ -6210,7 +6010,6 @@
     "feed_title_en": "Nova Compact Rope Set | EGP 11,700",
     "category_slug_en": "outdoor-rope-furniture",
     "slug_en": "p227-nova-compact-rope-set",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/10fa83d4cdf2-480.webp",
@@ -6224,14 +6023,12 @@
         "src": "/assets/images/optimized/10fa83d4cdf2.webp",
         "width": 1152
       }
-    ],
-    "old_price": 13000
+    ]
   },
   {
     "id": 228,
     "name": "شمسية سنتر ميكانيزم 3م",
     "price": 9900,
-    "is_offer": true,
     "category": "شمسيات",
     "category_id": 4,
     "is_active": true,
@@ -6288,14 +6085,12 @@
       }
     ],
     "dimensions": "المقاس: 3 متر",
-    "dimensions_en": "Size: 3 m",
-    "old_price": 11000
+    "dimensions_en": "Size: 3 m"
   },
   {
     "id": 229,
     "name": "شمسية سنتر ميكانيزم 4م",
     "price": 10800,
-    "is_offer": true,
     "category": "شمسيات",
     "category_id": 4,
     "is_active": true,
@@ -6348,8 +6143,7 @@
       }
     ],
     "dimensions": "المقاس: 4 متر",
-    "dimensions_en": "Size: 4 m",
-    "old_price": 12000
+    "dimensions_en": "Size: 4 m"
   },
   {
     "id": 233,
@@ -6395,7 +6189,6 @@
     "feed_title_en": "Ultra Umbrella 3 m | EGP 31,500",
     "category_slug_en": "outdoor-umbrellas",
     "slug_en": "p233-angel-3m-ultra-side-umbrella",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/c59594bf8bb9-480.webp",
@@ -6407,8 +6200,7 @@
       }
     ],
     "dimensions": "المقاس: 3 متر · القاعدة 100 × 100 سم",
-    "dimensions_en": "Size: 3 m · Base 100 × 100 cm",
-    "old_price": 35000
+    "dimensions_en": "Size: 3 m · Base 100 × 100 cm"
   },
   {
     "id": 234,
@@ -6454,7 +6246,6 @@
     "feed_title_en": "Ultra Umbrella 4 m | EGP 34,200",
     "category_slug_en": "outdoor-umbrellas",
     "slug_en": "p234-angel-4m-ultra-side-umbrella",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/cbcaa6690ddb-480.webp",
@@ -6466,8 +6257,7 @@
       }
     ],
     "dimensions": "المقاس: 4 متر · القاعدة 100 × 100 سم",
-    "dimensions_en": "Size: 4 m · Base 100 × 100 cm",
-    "old_price": 38000
+    "dimensions_en": "Size: 4 m · Base 100 × 100 cm"
   },
   {
     "id": 235,
@@ -6513,7 +6303,6 @@
     "catalog_title_en": "Relax Rocking Chair | EGP 2,250",
     "feed_title_en": "Relax Rocking Chair | EGP 2,250",
     "slug_en": "p235-relax-rocking-chair",
-    "is_offer": true,
     "image_variants": [
       {
         "src": "/assets/images/optimized/23e99d2259cd-480.webp",
@@ -6524,7 +6313,6 @@
         "width": 900
       }
     ],
-    "category_slug_en": "metal-outdoor-furniture",
-    "old_price": 4500
+    "category_slug_en": "metal-outdoor-furniture"
   }
 ]

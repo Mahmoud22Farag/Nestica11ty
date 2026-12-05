@@ -93,6 +93,21 @@ export default function (eleventyConfig) {
     )
   );
 
+  eleventyConfig.addFilter("byIds", (items = [], ids = []) =>
+    asArray(ids)
+      .map((id) => asArray(items).find((item) => String(item?.id) === String(id) && item?.is_active !== false))
+      .filter(Boolean)
+  );
+
+  eleventyConfig.addFilter("sumPrice", (items = []) =>
+    asArray(items).reduce((sum, item) => sum + Number(item?.price || 0), 0)
+  );
+
+  eleventyConfig.addFilter("isPast", (isoDate = "") => {
+    const t = Date.parse(isoDate);
+    return Number.isFinite(t) && Date.now() > t;
+  });
+
   eleventyConfig.addFilter("featured", (items = []) =>
     asArray(items).filter((item) =>
       item?.is_active !== false && Boolean(item?.is_featured)

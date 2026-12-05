@@ -1,0 +1,40 @@
+[
+  {
+    "id": "full-set",
+    "icon": "bi-umbrella",
+    "title_ar": "عرض الطقم الكامل",
+    "title_en": "The Full Set Offer",
+    "copy_ar": "سفرة + شمسية بسعر واحد.",
+    "copy_en": "A dining set + an umbrella for one price.",
+    "product_ids": [18, 212],
+    "show_total": true,
+    "whatsapp_ar": "عاوز عرض الطقم الكامل: سفرة أكواريو + شمسية ديكو 3م",
+    "whatsapp_en": "I'd like the Full Set offer: Aquario dining set + Deco umbrella 3 m"
+  },
+  {
+    "id": "ridge-side-umbrella",
+    "icon": "bi-tag",
+    "title_ar": "عرض الركنة والشمسية الجانبية",
+    "title_en": "Corner Set & Side Umbrella Offer",
+    "copy_ar": "أرخص من السوق.",
+    "copy_en": "Cheaper than the market.",
+    "product_ids": [15, 79],
+    "show_total": false,
+    "whatsapp_ar": "عاوز أعرف تفاصيل عرض الركنة Ridge والشمسية الجانبية 3×3",
+    "whatsapp_en": "I'd like details on the Ridge corner set and the 3×3 side umbrella offer"
+  },
+  {
+    "id": "cafes",
+    "icon": "bi-cup-hot",
+    "title_ar": "عرض الكافيهات والمطاعم",
+    "title_en": "Cafés & Restaurants Offer",
+    "copy_ar": "٣ شماسي أو أكتر بخصم كمية + معاينة مجانية.",
+    "copy_en": "3 umbrellas or more with a quantity discount + a free site inspection.",
+    "product_ids": [212, 228, 229],
+    "show_total": false,
+    "category_slug_ar": "شمسيات",
+    "category_slug_en": "outdoor-umbrellas",
+    "whatsapp_ar": "عندي كافيه/مطعم ومحتاج 3 شماسي أو أكتر، عاوز عرض سعر الكمية والمعاينة المجانية",
+    "whatsapp_en": "I run a café/restaurant and need 3 or more umbrellas. I'd like a quantity quote and the free site inspection"
+  }
+]

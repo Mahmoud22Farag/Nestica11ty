@@ -14,11 +14,20 @@
   "instagram": "https://www.instagram.com/nestica9",
   "tiktok": "https://www.tiktok.com/@nestica.outdoor",
   "ga4MeasurementId": "",
-  "leadTimeMinDays": 5,
+  "leadTimeMinDays": 7,
   "leadTimeMaxDays": 10,
   "delivery": {
     "cairoGiza": 1000,
     "otherGovernorates": 2000
+  },
+  "promo": {
+    "active": true,
+    "percent": 10,
+    "endsAt": "2026-12-31T23:59:59+02:00",
+    "textAr": "عرض الشتا: خصم ١٠٪ لحد ٣١ ديسمبر",
+    "noteAr": "الأسعار المعروضة بعد الخصم",
+    "textEn": "Winter offer: 10% off until 31 December",
+    "noteEn": "Prices shown already include the discount"
   },
   "payment": {
     "depositPercent": 25

@@ -6,8 +6,9 @@ preloadImage: /assets/images/new-hero.webp
 image: /assets/images/new-hero.webp
 ---
 {% set activeProducts = products | active %}
-{% set offerProducts = products | offers %}
 {% set featuredProducts = products | featured %}
+
+{% include "components/promo-bar.njk" %}
 
 <section class="hero-section">
   <div class="container">
@@ -99,25 +100,15 @@ image: /assets/images/new-hero.webp
 </section>
 {% endif %}
 
-{% if offerProducts.length %}
 <section class="offers-home section-space">
   <div class="container">
     <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
-      <div><span class="section-kicker">لفترة محدودة</span><h2>عروض نستيكا الحالية</h2><p>خصومات على منتجات مختارة، راجع تفاصيل كل عرض قبل الطلب.</p></div>
+      <div><span class="section-kicker">لحد ٣١ ديسمبر</span><h2>عروض نستيكا الحالية</h2><p>خصم ١٠٪ لحد ٣١ ديسمبر، والأسعار المعروضة بعد الخصم.</p></div>
       <a class="btn btn-warning rounded-pill fw-bold" href="{{ '/offers/' | url }}">شوف كل العروض</a>
     </div>
-    <div class="offers-slider-wrapper">
-      <button type="button" class="offers-nav" id="offersPrev" onclick="scrollOffers(-1)" aria-label="العرض السابق">›</button>
-      <div class="offers-slider" id="offersSlider">
-        {% for product in offerProducts | limit(10) %}
-        <div class="home-offer-item">{% include "components/product-card.njk" %}</div>
-        {% endfor %}
-      </div>
-      <button type="button" class="offers-nav" id="offersNext" onclick="scrollOffers(1)" aria-label="العرض التالي">‹</button>
-    </div>
+    {% include "components/offer-bundles.njk" %}
   </div>
 </section>
-{% endif %}
 
 <section class="container section-space">
   <div class="section-heading text-center"><span class="section-kicker">حسب المكان</span><h2>اختار أثاث مناسب لمساحتك</h2><p>صفحات مخصصة تساعدك تبدأ من طبيعة المكان قبل اختيار الموديل.</p></div>

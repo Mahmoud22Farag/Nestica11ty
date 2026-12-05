@@ -1,0 +1,14 @@
+{# Winter offer strip. Turn it off by setting settings.promo.active to false.
+   It also hides itself in the browser once promo.endsAt has passed. #}
+{% set promoLang = lang or 'ar' %}
+{% if settings.promo and settings.promo.active and not (settings.promo.endsAt | isPast) %}
+<div class="promo-bar" role="note" data-promo-ends="{{ settings.promo.endsAt }}">
+  <div class="container">
+    <i class="bi bi-snow" aria-hidden="true"></i>
+    <strong>{{ settings.promo.textEn if promoLang == 'en' else settings.promo.textAr }}</strong>
+    <span>{{ settings.promo.noteEn if promoLang == 'en' else settings.promo.noteAr }}</span>
+    <a href="{{ '/offers/' | localeUrl(promoLang) | url }}">{{ 'See the offers' if promoLang == 'en' else 'شوف العروض' }}</a>
+  </div>
+</div>
+<script>(function(){var b=document.currentScript.previousElementSibling;var e=Date.parse(b.getAttribute('data-promo-ends'));if(e&&Date.now()>e){b.remove();}})();</script>
+{% endif %}
