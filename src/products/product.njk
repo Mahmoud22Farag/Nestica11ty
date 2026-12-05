@@ -7,8 +7,8 @@ permalink: "/products/{{ product.slug }}/"
 layout: layouts/product.njk
 ogType: product
 eleventyComputed:
-  title: "{{ product.seo_title or product.name }}"
-  description: "{{ product.seo_description or product.description_ar or product.name }}"
+  title: "{{ product | productSeoTitleAr }}"
+  description: "{{ product | productSeoDescAr(settings) }}"
   image: "{{ product.main_image }}"
   alternateEnPath: "/en/products/{{ product.slug_en }}/"
 ---

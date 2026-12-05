@@ -8,6 +8,11 @@ export default function (eleventyConfig) {
     "src/yffd39d9g7szeziw2mfpmga9q1231t.html": "yffd39d9g7szeziw2mfpmga9q1231t.html"
   });
   eleventyConfig.ignores.add("src/yffd39d9g7szeziw2mfpmga9q1231t.html");
+  // Google Search Console ownership file (keep it, or verification is lost).
+  eleventyConfig.addPassthroughCopy({
+    "src/google5d0c7bf136d60c83.html": "google5d0c7bf136d60c83.html"
+  });
+  eleventyConfig.ignores.add("src/google5d0c7bf136d60c83.html");
 
   // Date N days after the build (Cairo time), used for the "made to order"
   // ready date in Google data. format "date" → 2026-11-11,
@@ -182,6 +187,73 @@ export default function (eleventyConfig) {
     return clean.length > 160
       ? `${clean.slice(0, 157).trim()}...`
       : clean;
+  });
+
+  // Clean raw product copy (», *, **, line breaks) so it can be shown to
+  // Google in meta tags, JSON-LD and the Merchant feed.
+  const cleanProductText = (value = "") =>
+    String(value || "")
+      .replace(/<[^>]*>/g, " ")
+      .replace(/\*+/g, "")
+      .replace(/[»«•]/g, " ")
+      .replace(/\s*\n+\s*/g, "، ")
+      .replace(/(،\s*){2,}/g, "، ")
+      .replace(/\s{2,}/g, " ")
+      .replace(/^[،\s]+|[،\s]+$/g, "")
+      .trim();
+  eleventyConfig.addFilter("cleanProductText", cleanProductText);
+
+  // Arabic search phrase per category (what people in Egypt actually type).
+  const categoryKeywordAr = {
+    "شمسيات": "شمسيات حدائق",
+    "Swings": "مراجيح حدائق",
+    "دوبار": "أثاث حدائق دوبار",
+    "حديد": "أثاث حدائق حديد",
+    "حديد-بأضافة-خشب": "أثاث حدائق حديد وخشب",
+    "بين-باج": "بين باج خارجي",
+    "سفر": "سفرة حدائق",
+    "رتان": "أثاث حدائق راتان"
+  };
+  const keywordFor = (product = {}) =>
+    categoryKeywordAr[product.category_slug] ||
+    String(product.category_name || "أثاث حدائق").replace(/\s*Outdoor\s*/g, " ").trim();
+  const firstSpec = (product = {}) =>
+    cleanProductText(String(product.card_description || "").split(/[|•]/)[0])
+      .replace(/\s*(outdoor|Outdoor)\s*/g, " ").trim();
+  const arNum = (n) => Number(n || 0).toLocaleString("en-US");
+
+  // <title> for Arabic product pages: name + main spec, else name + keyword.
+  eleventyConfig.addFilter("productSeoTitleAr", (product = {}) => {
+    if (product.meta_title_ar) return product.meta_title_ar;
+    const name = String(product.name || "").trim();
+    const spec = firstSpec(product);
+    const kw = keywordFor(product);
+    // The base layout appends " | Nestica" when the result stays <= 60 chars.
+    const candidates = [
+      spec && !name.includes(spec) ? `${name} ${spec} | ${kw}` : "",
+      spec && !name.includes(spec) ? `${name} ${spec}` : "",
+      `${name} | ${kw}`,
+      name
+    ].filter(Boolean);
+    return candidates.find((c) => c.length <= 50) || candidates.find((c) => c.length <= 60) || name;
+  });
+
+  // Meta description for Arabic product pages (≈150 chars, no raw symbols).
+  eleventyConfig.addFilter("productSeoDescAr", (product = {}, settings = {}) => {
+    if (product.meta_description_ar) return product.meta_description_ar;
+    const name = String(product.name || "").trim();
+    const spec = firstSpec(product);
+    const min = settings.leadTimeMinDays || 7;
+    const max = settings.leadTimeMaxDays || 10;
+    const parts = [
+      `${name}${spec && !name.includes(spec) ? `: ${spec}` : ""}.`,
+      `${keywordFor(product)} من نستيكا بسعر ${arNum(product.price)} جنيه،`,
+      `تنفيذ ${min}–${max} أيام وتوصيل للقاهرة والجيزة.`
+    ];
+    let out = parts.join(" ");
+    if (out.length > 160) out = [parts[0], parts[1].replace(/،$/, "."), ].join(" ");
+    if (out.length > 160) out = `${out.slice(0, 157).trim()}...`;
+    return out;
   });
 
   eleventyConfig.addFilter("jsonLdSafe", (value = "") =>

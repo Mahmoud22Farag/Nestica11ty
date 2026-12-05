@@ -12,7 +12,7 @@ eleventyExcludeFromCollections: true
 <item>
 <g:id>{{ product.sku }}</g:id>
 <g:title><![CDATA[{{ product.name }}]]></g:title>
-<g:description><![CDATA[{{ product.seo_description or product.description_ar }}]]></g:description>
+<g:description><![CDATA[{{ product | productSeoDescAr(settings) }} {{ (product.description_ar or product.description) | cleanProductText }}]]></g:description>
 <g:link>{{ settings.siteUrl }}/products/{{ product.slug }}/</g:link>
 <g:image_link>{{ settings.siteUrl }}{{ product.main_image }}</g:image_link>
 <g:availability>{% if product.feed_availability %}{{ product.feed_availability }}{% elif product.is_ready %}in_stock{% else %}backorder{% endif %}</g:availability>{% if not product.feed_availability and not product.is_ready %}
