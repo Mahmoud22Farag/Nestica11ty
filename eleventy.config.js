@@ -8,6 +8,11 @@ export default function (eleventyConfig) {
     "src/yffd39d9g7szeziw2mfpmga9q1231t.html": "yffd39d9g7szeziw2mfpmga9q1231t.html"
   });
   eleventyConfig.ignores.add("src/yffd39d9g7szeziw2mfpmga9q1231t.html");
+  // Google Search Console ownership file (keep it, or verification is lost).
+  eleventyConfig.addPassthroughCopy({
+    "src/google5d0c7bf136d60c83.html": "google5d0c7bf136d60c83.html"
+  });
+  eleventyConfig.ignores.add("src/google5d0c7bf136d60c83.html");
 
   // Date N days after the build (Cairo time), used for the "made to order"
   // ready date in Google data. format "date" → 2026-11-11,
