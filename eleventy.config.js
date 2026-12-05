@@ -133,6 +133,16 @@ export default function (eleventyConfig) {
     )
   );
 
+  // Landing pages: products by id list (keeps order, skips inactive/duplicates).
+  eleventyConfig.addFilter("byIds", (items = [], ids = []) => {
+    const map = new Map(asArray(items).filter((p) => p?.is_active !== false).map((p) => [String(p.id), p]));
+    const seen = new Set();
+    return asArray(ids).map(String).filter((id) => !seen.has(id) && seen.add(id)).map((id) => map.get(id)).filter(Boolean);
+  });
+  eleventyConfig.addFilter("byLocation", (items = [], slug = "") =>
+    asArray(items).filter((item) => item?.location_slug === slug)
+  );
+
   eleventyConfig.addFilter("deliveriesForProduct", (items = [], productId = "") =>
     asArray(items).filter((item) =>
       String(item?.product_id || "") === String(productId)
