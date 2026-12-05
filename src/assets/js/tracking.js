@@ -28,6 +28,12 @@ document.addEventListener('DOMContentLoaded', () => {
 document.addEventListener('click', event => {
   const link = event.target.closest?.('a[href]');
   if (!link || link.hasAttribute('onclick')) return;
+  if (link.protocol === 'tel:') {
+    // Phone calls are a lead too (Google Ads conversion via GA4 key event).
+    if (typeof fbq === 'function') fbq('track', 'Contact', {source: 'phone_click'});
+    nesticaTrack('phone_click', {source: 'tel_link', page_path: location.pathname});
+    return;
+  }
   try {
     const url = new URL(link.href);
     if (['wa.me', 'api.whatsapp.com', 'web.whatsapp.com'].includes(url.hostname)) {
