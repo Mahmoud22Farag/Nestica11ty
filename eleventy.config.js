@@ -117,12 +117,15 @@ export default function (eleventyConfig) {
   // products.json are already discounted, so the original is price / (1 - pct).
   // Returns 0 (show nothing) when the promo is off or over, the product sets
   // "promo_excluded": true, or the original would not be a round figure.
+  // "promo_original" on a product sets the pre-discount price by hand.
   eleventyConfig.addFilter("promoOriginal", (product = {}, promo = {}) => {
     const price = Number(product?.price || 0);
     const pct = Number(promo?.percent || 0);
     const ends = Date.parse(promo?.endsAt || "");
     if (!promo?.active || !price || !pct || product?.promo_excluded) return 0;
     if (Number.isFinite(ends) && Date.now() > ends) return 0;
+    const manual = Number(product?.promo_original || 0);
+    if (manual > price) return manual;
     const original = price / (1 - pct / 100);
     return Math.abs(original - Math.round(original / 10) * 10) < 0.01 ? Math.round(original) : 0;
   });
