@@ -14,7 +14,7 @@
     <div class="product-meta-line"><a href="{{ ('/categories/' + categorySlug + '/') | localeUrl(currentLang) | url }}">{{ productCategory }}</a>{% if productMaterial %}<span>{{ productMaterial }}</span>{% endif %}</div>
     <h3 class="product-title"><a href="{{ ('/products/' + productSlug + '/') | localeUrl(currentLang) | url }}">{{ productName }}</a></h3>
     {% if productDesc %}<p class="product-short-desc">{{ productDesc }}</p>{% endif %}
-    <div class="product-card-price"><span class="normal-price">{{ product.price | egp }}</span></div>
+    {% set cardOriginal = product | promoOriginal(settings.promo) %}<div class="product-card-price">{% if cardOriginal %}<span class="new-price">{{ product.price | egp }}</span><del class="old-price">{{ cardOriginal | egp }}</del><span class="promo-pill">{{ ('-' ~ settings.promo.percent ~ '%') if currentLang == 'en' else ('خصم ' ~ settings.promo.percent ~ '%') }}</span>{% else %}<span class="normal-price">{{ product.price | egp }}</span>{% endif %}</div>
     <div class="product-card-actions mt-auto">
       <a href="{{ ('/products/' + productSlug + '/') | localeUrl(currentLang) | url }}" class="btn btn-dark rounded-pill">{{ tr.details }}</a>
       <a class="btn btn-outline-success rounded-pill" href="https://wa.me/{{ settings.whatsapp | replace('+','') }}?text={{ ((tr.askAbout + ' ' + productName + ' - ' + settings.siteUrl + (('/products/' + productSlug + '/') | localeUrl(currentLang)))) | urlencode }}" target="_blank" rel="noopener" onclick="trackWhatsappLead('product_card_whatsapp')" aria-label="{{ tr.askAbout }} {{ productName }}"><i class="bi bi-whatsapp"></i></a>

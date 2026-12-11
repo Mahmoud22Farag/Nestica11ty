@@ -33,7 +33,12 @@ function fbTrack(eventName, payload = {}) {
 }
 
 function trackWhatsappLead(source = "whatsapp_click", product = window.nesticaProductMeta) {
-  if (typeof fbq === "function") fbq("trackCustom", "WhatsAppClick", {source});
+  // Standard "Contact" event so Meta can optimise and report on WhatsApp clicks
+  // (custom events need extra confirmation in Events Manager before ads can use them).
+  if (typeof fbq === "function") {
+    fbq("track", "Contact", {content_name: source, ...(product ? {content_ids: [String(product.id)], value: Number(product.price) || 0, currency: "EGP"} : {})});
+    fbq("trackCustom", "WhatsAppClick", {source});
+  }
   if (window.ttq && typeof window.ttq.track === "function") window.ttq.track("Contact", {description: source});
   nesticaTrack("whatsapp_click", {source, page_path: location.pathname,
     ...(product ? {item_id: String(product.id), item_name: product.name, value: Number(product.price) || 0, currency: "EGP"} : {})});

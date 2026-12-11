@@ -1683,3 +1683,13 @@ textarea:focus-visible,
 .offer-bundle-total { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 12px 14px; border-radius: 14px; background: var(--cream, #f7f2ea); }
 .offer-bundle-total strong { font-size: 1.35rem; font-weight: 900; color: var(--navy); }
 .offer-bundle-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Dec 2026: promo price + mobile product page */
+.promo-pill{display:inline-block;padding:2px 10px;border-radius:999px;background:#fdecea;color:#b42318;font-weight:800;font-size:.78rem}
+.product-page-price .old-price{font-size:1.05rem;margin-inline-start:10px}
+.product-page-price .promo-pill{margin-inline-start:8px;vertical-align:middle}
+.product-page-price .promo-deadline{display:block;color:#b42318;font-weight:700}
+@media(max-width:767px){
+  .product-main-wrap > img{max-height:52vh;object-fit:contain;background:#eef1f4}
+  .product-page-section .row.g-5{--bs-gutter-y:1.25rem}
+}
