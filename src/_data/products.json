@@ -5750,9 +5750,9 @@
     "category_id": 4,
     "is_active": true,
     "slug": "product-236-شمسية-سنتر-مربع-4م",
-    "main_image": "/assets/images/optimized/d687896abfda.webp",
+    "main_image": "/assets/images/optimized/square-center-umbrella-4m.webp",
     "gallery": [
-      "/assets/images/optimized/d687896abfda.webp"
+      "/assets/images/optimized/square-center-umbrella-4m.webp"
     ],
     "catalog_title": "شمسية سنتر مربع 4م | EGP 25,000",
     "card_description": "مربعة 4×4 متر · ظل واسع",
@@ -5785,20 +5785,20 @@
     "seo_description_en": "Square 4×4 m center umbrella from Nestica at EGP 25,000. Wide shade for cafés, restaurants and gardens, with optional logo printing.",
     "catalog_title_en": "Square Center Umbrella 4 m | EGP 25,000",
     "feed_title_en": "Square Center Umbrella 4 m | EGP 25,000",
-    "main_image_width": 1254,
-    "main_image_height": 1254,
+    "main_image_width": 1400,
+    "main_image_height": 1400,
     "image_variants": [
       {
-        "src": "/assets/images/optimized/d687896abfda-480.webp",
+        "src": "/assets/images/optimized/square-center-umbrella-4m-480.webp",
         "width": 480
       },
       {
-        "src": "/assets/images/optimized/d687896abfda-960.webp",
+        "src": "/assets/images/optimized/square-center-umbrella-4m-960.webp",
         "width": 960
       },
       {
-        "src": "/assets/images/optimized/d687896abfda.webp",
-        "width": 1254
+        "src": "/assets/images/optimized/square-center-umbrella-4m.webp",
+        "width": 1400
       }
     ],
     "dimensions": "المقاس: 4 × 4 متر · مربع",
@@ -5813,9 +5813,9 @@
     "category_id": 4,
     "is_active": true,
     "slug": "product-237-شمسية-سنتر-مربع-5م",
-    "main_image": "/assets/images/optimized/d642124cd4fb.webp",
+    "main_image": "/assets/images/optimized/square-center-umbrella-5m.webp",
     "gallery": [
-      "/assets/images/optimized/d642124cd4fb.webp"
+      "/assets/images/optimized/square-center-umbrella-5m.webp"
     ],
     "catalog_title": "شمسية سنتر مربع 5م | EGP 35,000",
     "card_description": "مربعة 5×5 متر · ظل واسع",
@@ -5848,12 +5848,20 @@
     "seo_description_en": "Square 5×5 m center umbrella from Nestica at EGP 35,000. Wide shade for cafés, restaurants and gardens, with optional logo printing.",
     "catalog_title_en": "Square Center Umbrella 5 m | EGP 35,000",
     "feed_title_en": "Square Center Umbrella 5 m | EGP 35,000",
-    "main_image_width": 471,
-    "main_image_height": 312,
+    "main_image_width": 1400,
+    "main_image_height": 1400,
     "image_variants": [
       {
-        "src": "/assets/images/optimized/d642124cd4fb.webp",
-        "width": 471
+        "src": "/assets/images/optimized/square-center-umbrella-5m-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/images/optimized/square-center-umbrella-5m-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/assets/images/optimized/square-center-umbrella-5m.webp",
+        "width": 1400
       }
     ],
     "dimensions": "المقاس: 5 × 5 متر · مربع",
@@ -5868,9 +5876,9 @@
     "category_id": 4,
     "is_active": true,
     "slug": "product-238-شمسية-سنتر-مربع-6م",
-    "main_image": "/assets/images/optimized/f695e9cf45c4.webp",
+    "main_image": "/assets/images/optimized/square-center-umbrella-6m.webp",
     "gallery": [
-      "/assets/images/optimized/f695e9cf45c4.webp"
+      "/assets/images/optimized/square-center-umbrella-6m.webp"
     ],
     "catalog_title": "شمسية سنتر مربع 6م | EGP 45,000",
     "card_description": "مربعة 6×6 متر · ظل واسع",
@@ -5903,12 +5911,20 @@
     "seo_description_en": "Square 6×6 m center umbrella from Nestica at EGP 45,000. Wide shade for cafés, restaurants and gardens, with optional logo printing.",
     "catalog_title_en": "Square Center Umbrella 6 m | EGP 45,000",
     "feed_title_en": "Square Center Umbrella 6 m | EGP 45,000",
-    "main_image_width": 480,
-    "main_image_height": 290,
+    "main_image_width": 1400,
+    "main_image_height": 1400,
     "image_variants": [
       {
-        "src": "/assets/images/optimized/f695e9cf45c4.webp",
+        "src": "/assets/images/optimized/square-center-umbrella-6m-480.webp",
         "width": 480
+      },
+      {
+        "src": "/assets/images/optimized/square-center-umbrella-6m-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/assets/images/optimized/square-center-umbrella-6m.webp",
+        "width": 1400
       }
     ],
     "dimensions": "المقاس: 6 × 6 متر · مربع",
