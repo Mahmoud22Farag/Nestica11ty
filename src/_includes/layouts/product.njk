@@ -29,7 +29,7 @@ layout: layouts/base.njk
     <div class="col-lg-6 product-info-column">
       <div class="product-category-link"><a href="{{ ('/categories/' + categorySlug + '/') | localeUrl(currentLang) | url }}">{{ productCategory }}</a><span>SKU: {{ product.sku }}</span></div>
       <h1>{{ productName }}</h1>{% if productShort %}<p class="product-page-short-desc">{{ productShort }}</p>{% endif %}
-      <div class="product-page-price"><span class="main-price">{{ product.price | egp }}</span><small>{{ 'Base price before customization or delivery' if currentLang == 'en' else 'السعر الأساسي قبل أي تعديلات أو توصيل' }}</small></div>
+      {% set pageOriginal = product | promoOriginal(settings.promo) %}<div class="product-page-price"><span class="main-price">{{ product.price | egp }}</span>{% if pageOriginal %}<del class="old-price">{{ pageOriginal | egp }}</del><span class="promo-pill">{{ ('Save ' ~ ((pageOriginal - product.price) | egp)) if currentLang == 'en' else ('وفّرت ' ~ ((pageOriginal - product.price) | egp)) }}</span><small class="promo-deadline">{{ ('Winter offer ends 31 December' if currentLang == 'en' else 'عرض الشتا لحد ٣١ ديسمبر') }}</small>{% endif %}<small>{{ 'Base price before customization or delivery' if currentLang == 'en' else 'السعر الأساسي قبل أي تعديلات أو توصيل' }}</small></div>
       <p class="deposit-line"><i class="bi bi-shield-check" aria-hidden="true"></i> {{ ('You pay ' ~ settings.payment.depositPercent ~ '% upfront and the rest after you inspect it') if currentLang == 'en' else 'بتدفع ٢٥٪ مقدم والباقي بعد ما تعاين' }}</p>
 
       <div class="product-facts">
