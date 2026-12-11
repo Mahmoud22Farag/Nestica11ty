@@ -60,7 +60,7 @@
     ],
     "dimensions": "المقاس: 3 متر · دائري أو مربع",
     "dimensions_en": "Size: 3 m · Round or square",
-    "promo_excluded": true
+    "promo_original": 8890
   },
   {
     "id": 6,
@@ -123,7 +123,7 @@
     ],
     "dimensions": "المقاس: 4 متر · دائري",
     "dimensions_en": "Size: 4 m · Round",
-    "promo_excluded": true
+    "promo_original": 9440
   },
   {
     "id": 79,
@@ -188,7 +188,7 @@
     ],
     "dimensions": "المقاس: 3 × 3 متر · دائري أو مربع",
     "dimensions_en": "Size: 3 × 3 m · Round or square",
-    "promo_excluded": true
+    "promo_original": 27780
   },
   {
     "id": 80,
@@ -246,7 +246,7 @@
     ],
     "dimensions": "المقاس: 4 × 4 متر · دائري أو مربع",
     "dimensions_en": "Size: 4 × 4 m · Round or square",
-    "promo_excluded": true
+    "promo_original": 33330
   },
   {
     "id": 8,
@@ -5565,8 +5565,7 @@
       }
     ],
     "dimensions": "المقاس: 3 متر · دائري أو مربع",
-    "dimensions_en": "Size: 3 m · Round or square",
-    "promo_excluded": true
+    "dimensions_en": "Size: 3 m · Round or square"
   },
   {
     "id": 229,
@@ -5625,7 +5624,7 @@
     ],
     "dimensions": "المقاس: 4 متر · دائري",
     "dimensions_en": "Size: 4 m · Round",
-    "promo_excluded": true
+    "promo_original": 10560
   },
   {
     "id": 233,
@@ -5683,7 +5682,7 @@
     ],
     "dimensions": "المقاس: 3 متر · القاعدة 100 × 100 سم · دائري أو مربع",
     "dimensions_en": "Size: 3 m · Base 100 × 100 cm · Round or square",
-    "promo_excluded": true
+    "promo_original": 33330
   },
   {
     "id": 234,
@@ -5741,7 +5740,7 @@
     ],
     "dimensions": "المقاس: 4 متر · القاعدة 100 × 100 سم · دائري أو مربع",
     "dimensions_en": "Size: 4 m · Base 100 × 100 cm · Round or square",
-    "promo_excluded": true
+    "promo_original": 38890
   },
   {
     "id": 235,
