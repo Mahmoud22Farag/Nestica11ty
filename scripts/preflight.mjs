@@ -77,7 +77,8 @@ try {
       addPassthroughCopy() {},
       addGlobalData() {},
       ignores: { add() {} },
-      addFilter(name, callback) { filters.set(name, callback); }
+      addFilter(name, callback) { filters.set(name, callback); },
+      addTransform() {}
     };
     const result = configModule.default(mockConfig);
     if (result?.dir?.input !== "src") errors.push("Eleventy input directory must be src.");

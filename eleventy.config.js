@@ -118,6 +118,48 @@ export default function (eleventyConfig) {
   // Returns 0 (show nothing) when the promo is off or over, the product sets
   // "promo_excluded": true, or the original would not be a round figure.
   // "promo_original" on a product sets the pre-discount price by hand.
+  // Responsive images: any <img> pointing at a local .webp that has -480/-960
+  // siblings gets srcset + sizes, so phones download the small file. Small
+  // thumbnails (width <= 160) just switch to the -480 file.
+  const webpWidthCache = new Map();
+  const webpWidth = (file) => {
+    if (webpWidthCache.has(file)) return webpWidthCache.get(file);
+    let w = 0;
+    try {
+      const b = readFileSync(file);
+      const kind = b.toString("ascii", 12, 16);
+      if (kind === "VP8X") w = 1 + b.readUIntLE(24, 3);
+      else if (kind === "VP8L") w = 1 + (((b[22] & 0x3f) << 8) | b[21]);
+      else if (kind === "VP8 ") w = b.readUInt16LE(26) & 0x3fff;
+    } catch { w = 0; }
+    webpWidthCache.set(file, w);
+    return w;
+  };
+  eleventyConfig.addTransform("responsiveImages", function (content) {
+    const out = String(this.page?.outputPath || this.outputPath || "");
+    if (out && !out.endsWith(".html")) return content;
+    if (typeof content !== "string" || !content.includes("<img")) return content;
+    return content.replace(/<img\b[^>]*>/g, (tag) => {
+      if (/\ssrcset=/.test(tag)) return tag;
+      const m = tag.match(/\ssrc="(\/assets\/[^"?#]+?)\.webp"/);
+      if (!m) return tag;
+      const base = m[1];
+      const has = (w) => existsSync(`src${base}-${w}.webp`);
+      const shownW = Number((tag.match(/\swidth="(\d+)"/) || [])[1] || 0);
+      if (shownW && shownW <= 160) {
+        return has(480) ? tag.replace(m[0], ` src="${base}-480.webp"`) : tag;
+      }
+      const parts = [480, 960].filter(has).map((w) => `${base}-${w}.webp ${w}w`);
+      if (!parts.length) return tag;
+      const full = webpWidth(`src${base}.webp`);
+      if (full > 960) parts.push(`${base}.webp ${full}w`);
+      const sizes = /\sclass="[^"]*(hero|info-main-image)/.test(tag)
+        ? "(max-width: 992px) 100vw, 50vw"
+        : "(max-width: 576px) 100vw, (max-width: 992px) 50vw, 33vw";
+      return tag.replace(/^<img\b/, `<img srcset="${parts.join(", ")}" sizes="${sizes}"`);
+    });
+  });
+
   eleventyConfig.addFilter("promoOriginal", (product = {}, promo = {}) => {
     const price = Number(product?.price || 0);
     const pct = Number(promo?.percent || 0);

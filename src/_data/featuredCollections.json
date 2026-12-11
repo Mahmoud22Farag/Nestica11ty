@@ -3,16 +3,16 @@
     "id": 1,
     "name_ar": "اختيارات نستيكا",
     "name_en": "Nestica Picks",
-    "description_ar": "مجموعة مختارة من تصميمات وعروض نستيكا الحالية.",
-    "description_en": "A selected group of current Nestica designs and offers.",
+    "description_ar": "مجموعة مختارة من أكتر تصميمات نستيكا طلبًا: أطقم جلسات وسفر وشمسيات ومراجيح للحدائق والروف والتراس، بأسعار عرض الشتا.",
+    "description_en": "A hand-picked group of Nestica's most requested designs: lounge sets, dining sets, umbrellas and swings for gardens, roofs and terraces, at winter offer prices.",
     "slug": "nestica-picks"
   },
   {
     "id": 2,
     "name_ar": "حلول للمساحات الصغيرة",
     "name_en": "Small Space Solutions",
-    "description_ar": "اختيارات عملية للبلكونات والتراس والروف الصغير.",
-    "description_en": "Practical choices for balconies, terraces, and small roofs.",
+    "description_ar": "اختيارات عملية للبلكونات والتراس والروف الصغير: أطقم صغيرة وكراسي ومراجيح بتاخد مساحة أقل ومناسبة للاستخدام اليومي برة.",
+    "description_en": "Practical choices for balconies, terraces and small roofs: compact sets, chairs and swings that take less space and suit daily outdoor use.",
     "slug": "small-space-solutions"
   }
 ]
