@@ -5798,5 +5798,63 @@
     ],
     "category_slug_en": "metal-outdoor-furniture",
     "promo_excluded": true
+  },
+  {
+    "id": 239,
+    "name": "طقم ميش",
+    "price": 7500,
+    "category": "سفر",
+    "category_id": 5,
+    "is_active": true,
+    "slug": "product-239-طقم-ميش-طاولة-و4-كراسي",
+    "main_image": "/assets/images/optimized/mesh-set-grey.webp",
+    "gallery": [
+      "/assets/images/optimized/mesh-set-grey.webp",
+      "/assets/images/optimized/mesh-set-black.webp"
+    ],
+    "catalog_title": "طقم ميش | EGP 7,500",
+    "card_description": "طاولة + 4 كراسي · ميش رمادي أو أسود",
+    "feed_title": "طقم ميش | EGP 7,500",
+    "description": "طقم ميش: طاولة + 4 كراسي\n\nالخامات\n\n» هيكل معدن بلون خشبي (شكل البامبو)\n» قعدة وضهر ميش (تكستيلين) بيتحمل الشمس والمية وسهل في التنضيف\n» سطح الطاولة زجاج\n\nمتاح بلونين للميش: رمادي أو أسود\n\nمناسب للكافيهات والمطاعم والتراس والروف.\n\nالمقاسات والألوان وشكل الطاولة (مدوّرة أو مربعة) بتتأكد معانا على واتساب قبل التنفيذ.",
+    "category_name": "سفر Outdoor",
+    "category_slug": "سفر",
+    "material": "معدن بلون خشبي + ميش تكستيلين",
+    "spaces": [
+      "cafe-and-restaurant",
+      "terrace",
+      "roof",
+      "garden"
+    ],
+    "sku": "NST-0239",
+    "is_featured": false,
+    "is_ready": false,
+    "has_real_delivery": false,
+    "description_ar": "طقم ميش: طاولة + 4 كراسي\n\nالخامات\n\n» هيكل معدن بلون خشبي (شكل البامبو)\n» قعدة وضهر ميش (تكستيلين) بيتحمل الشمس والمية وسهل في التنضيف\n» سطح الطاولة زجاج\n\nمتاح بلونين للميش: رمادي أو أسود\n\nمناسب للكافيهات والمطاعم والتراس والروف.\n\nالمقاسات والألوان وشكل الطاولة (مدوّرة أو مربعة) بتتأكد معانا على واتساب قبل التنفيذ.",
+    "seo_title": "طقم ميش طاولة و4 كراسي | أثاث Outdoor في مصر",
+    "seo_description": "طقم ميش من نستيكا: طاولة و4 كراسي بهيكل معدن بلون خشبي وقعدة ميش تكستيلين، مناسب للكافيهات والتراس. متاح رمادي أو أسود.",
+    "main_image_width": 894,
+    "main_image_height": 668,
+    "name_en": "Mesh Set",
+    "card_description_en": "Table + 4 chairs · grey or black mesh",
+    "material_en": "Wood-look metal + textilene mesh",
+    "category_name_en": "Outdoor Dining Sets",
+    "description_en": "Mesh set: table + 4 chairs\n\nMaterials\n\n» Metal frame with a wood-look (bamboo-style) finish\n» Textilene mesh seat and back: sun- and water-resistant, easy to clean\n» Glass table top\n\nMesh available in two colors: grey or black\n\nSuited to cafés, restaurants, terraces and rooftops.\n\nDimensions, colors and table shape (round or square) are confirmed with Nestica on WhatsApp before production.",
+    "seo_title_en": "Mesh Set, Table and 4 Chairs | Outdoor Furniture in Egypt",
+    "seo_description_en": "Nestica mesh set: a table and 4 chairs with a wood-look metal frame and textilene mesh seats, made for cafés and terraces. Grey or black.",
+    "catalog_title_en": "Mesh Set | EGP 7,500",
+    "feed_title_en": "Mesh Set | EGP 7,500",
+    "category_slug_en": "outdoor-dining-sets",
+    "slug_en": "p239-mesh-set",
+    "promo_original": 8330,
+    "image_variants": [
+      {
+        "src": "/assets/images/optimized/mesh-set-grey-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/images/optimized/mesh-set-grey.webp",
+        "width": 894
+      }
+    ]
   }
 ]
