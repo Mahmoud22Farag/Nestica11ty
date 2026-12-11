@@ -5260,69 +5260,6 @@
     ]
   },
   {
-    "id": 223,
-    "name": "شمسية كانتيليفر",
-    "price": 28800,
-    "category": "شمسيات",
-    "category_id": 4,
-    "is_active": true,
-    "slug": "product-223-سفرة-كانتيليفر-6-أفراد",
-    "main_image": "/assets/images/optimized/3a3c9f783675.webp",
-    "gallery": [
-      "/assets/images/optimized/3a3c9f783675.webp"
-    ],
-    "catalog_title": "شمسية كانتيليفر | EGP 28,800",
-    "card_description": "شمسية جانبية كبيرة بدون عمود في المنتصف",
-    "feed_title": "شمسية كانتيليفر | EGP 28,800",
-    "description": "شمسية كانتيليفر جانبية كبيرة، العمود على الجنب فبتسيب المساحة اللي تحتها فاضية بدون عمود في المنتصف.\n\nالخامات: حديد وقماش شمسية.\nمناسبة للجاردن والروف والتراس، ومتاحة للاستفسار عن تنفيذ كميات للمطاعم والكافيهات.\nصورة المنتج من تسليم فعلي في مصر الجديدة.\n\nالسعر للشمسية فقط. يمكن مناقشة الألوان والمقاسات حسب المساحة، ويتم تأكيد التفاصيل والتوفر قبل التنفيذ.",
-    "category_name": "شمسيات حدائق وOutdoor",
-    "category_slug": "شمسيات",
-    "material": "حديد وقماش شمسية",
-    "spaces": [
-      "cafe-and-restaurant",
-      "garden",
-      "terrace",
-      "roof"
-    ],
-    "sku": "NST-0223",
-    "is_featured": true,
-    "is_ready": false,
-    "has_real_delivery": true,
-    "delivery_location_ar": "مصر الجديدة",
-    "delivery_location_en": "Heliopolis",
-    "description_ar": "شمسية كانتيليفر جانبية كبيرة، العمود على الجنب فبتسيب المساحة اللي تحتها فاضية بدون عمود في المنتصف.\n\nالخامات: حديد وقماش شمسية.\nمناسبة للجاردن والروف والتراس، ومتاحة للاستفسار عن تنفيذ كميات للمطاعم والكافيهات.\nصورة المنتج من تسليم فعلي في مصر الجديدة.\n\nالسعر للشمسية فقط. يمكن مناقشة الألوان والمقاسات حسب المساحة، ويتم تأكيد التفاصيل والتوفر قبل التنفيذ.",
-    "seo_title": "شمسية كانتيليفر | أثاث Outdoor في مصر",
-    "seo_description": "شوف شمسية كانتيليفر جانبية بسعر أساسي 28,800 جنيه من تسليمات نستيكا الحقيقية، مع تفاصيل الخامات وخيارات التنفيذ للمنازل والمطاعم والكافيهات.",
-    "main_image_width": 1080,
-    "main_image_height": 1440,
-    "name_en": "Cantilever Umbrella",
-    "card_description_en": "Large side cantilever umbrella with no central pole",
-    "material_en": "Metal and umbrella fabric",
-    "category_name_en": "Outdoor Umbrellas",
-    "description_en": "A large side cantilever umbrella: the pole sits to the side, leaving the shaded area clear with no central pole.\n\nMaterials: metal and umbrella fabric.\nSuitable for gardens, rooftops and terraces, with quantity inquiries available for cafes and restaurants.\nThe product photo is from a real Nestica delivery in Heliopolis.\n\nPrice is for the umbrella only. Color and size options depend on the space. Final details and availability are confirmed before production.",
-    "seo_title_en": "Cantilever Umbrella | Outdoor Furniture in Egypt",
-    "seo_description_en": "View the Cantilever Umbrella at a base price of EGP 28,800, photographed in a real Nestica delivery and available for home or hospitality inquiries.",
-    "catalog_title_en": "Cantilever Umbrella | EGP 28,800",
-    "feed_title_en": "Cantilever Umbrella | EGP 28,800",
-    "category_slug_en": "outdoor-umbrellas",
-    "slug_en": "p223-cantilever-dining-set-for-6",
-    "image_variants": [
-      {
-        "src": "/assets/images/optimized/3a3c9f783675-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/images/optimized/3a3c9f783675-960.webp",
-        "width": 960
-      },
-      {
-        "src": "/assets/images/optimized/3a3c9f783675.webp",
-        "width": 1080
-      }
-    ],
-    "promo_excluded": true
-  },
-  {
     "id": 224,
     "name": "باكدج هوسبيتاليتي جراند",
     "price": 36000,
