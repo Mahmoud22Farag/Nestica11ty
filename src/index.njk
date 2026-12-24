@@ -103,7 +103,7 @@ image: /assets/images/new-hero.webp
 <section class="offers-home section-space">
   <div class="container">
     <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3">
-      <div><span class="section-kicker">لحد ٣١ ديسمبر</span><h2>عروض نستيكا الحالية</h2><p>خصم ١٠٪ لحد ٣١ ديسمبر، والأسعار المعروضة بعد الخصم.</p></div>
+      <div><span class="section-kicker">{% if settings.promo.active %}لحد ٣١ ديسمبر{% else %}عروض{% endif %}</span><h2>عروض نستيكا الحالية</h2><p>{% if settings.promo.active %}خصم ١٠٪ لحد ٣١ ديسمبر، والأسعار المعروضة بعد الخصم.{% else %}طقم كامل بسعر واحد، وخصم كمية للكافيهات والمطاعم.{% endif %}</p></div>
       <a class="btn btn-warning rounded-pill fw-bold" href="{{ '/offers/' | url }}">شوف كل العروض</a>
     </div>
     {% include "components/offer-bundles.njk" %}

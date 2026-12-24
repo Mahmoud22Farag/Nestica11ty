@@ -172,6 +172,35 @@ export default function (eleventyConfig) {
     return Math.abs(original - Math.round(original / 10) * 10) < 0.01 ? Math.round(original) : 0;
   });
 
+  // Cart catalog (assets/js/catalog-data.js): active products keyed by id.
+  eleventyConfig.addFilter("cartCatalog", (items = []) => {
+    const out = {};
+    for (const p of asArray(items)) {
+      if (p?.is_active === false) continue;
+      out[String(p.id)] = {
+        id: String(p.id),
+        name_ar: p.name,
+        name_en: p.name_en,
+        price: Number(p.price || 0),
+        image: p.main_image,
+        slug_ar: p.slug,
+        slug_en: p.slug_en
+      };
+    }
+    return JSON.stringify(out).replace(/</g, "\\u003c");
+  });
+
+  // Category SEO text can say {min_price}: the cheapest active product in it.
+  eleventyConfig.addFilter("fillMinPrice", (text = "", items = [], slug = "") => {
+    if (!String(text).includes("{min_price}")) return text;
+    const prices = asArray(items)
+      .filter((p) => p?.is_active !== false && (p.category_slug === slug || p.category_slug_en === slug))
+      .map((p) => Number(p.price || 0))
+      .filter(Boolean);
+    const min = prices.length ? Math.min(...prices) : 0;
+    return String(text).replaceAll("{min_price}", min.toLocaleString("en-US"));
+  });
+
   eleventyConfig.addFilter("featured", (items = []) =>
     asArray(items).filter((item) =>
       item?.is_active !== false && Boolean(item?.is_featured)

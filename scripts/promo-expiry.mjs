@@ -1,0 +1,41 @@
+// Ends the site-wide promo automatically.
+// Prices in products.json are the discounted prices while settings.promo is on.
+// Once settings.promo.endsAt has passed, this script (run before every build)
+// puts every product back on its pre-discount price and switches the promo off,
+// so the site, Google data, the Merchant/Facebook feeds and the cart all move
+// together. In CI it only changes the checked-out copy; commit the result once
+// so the repo matches the live site.
+// PROMO_NOW=2027-01-01T00:05:00+02:00 npm run build  -> test the switch early.
+import { readFile, writeFile } from "node:fs/promises";
+
+const settingsFile = "src/_data/settings.json";
+const productsFile = "src/_data/products.json";
+
+const settings = JSON.parse(await readFile(settingsFile, "utf8"));
+const promo = settings.promo || {};
+const now = process.env.PROMO_NOW ? Date.parse(process.env.PROMO_NOW) : Date.now();
+const ends = Date.parse(promo.endsAt || "");
+
+if (!promo.active || !Number.isFinite(ends) || now <= ends) {
+  console.log(`[promo] ${promo.active ? `on until ${promo.endsAt}` : "off"}; prices unchanged.`);
+  process.exit(0);
+}
+
+const pct = Number(promo.percent || 0);
+const products = JSON.parse(await readFile(productsFile, "utf8"));
+let changed = 0;
+for (const p of products) {
+  const price = Number(p.price || 0);
+  if (!price || p.promo_excluded) { delete p.promo_original; continue; }
+  const manual = Number(p.promo_original || 0);
+  let original = manual > price ? manual : price / (1 - pct / 100);
+  // Keep prices as round as the catalog uses (nearest 10 EGP).
+  original = Math.round(original / 10) * 10;
+  if (original !== price) { p.price = original; changed += 1; }
+  delete p.promo_original;
+}
+promo.active = false;
+
+await writeFile(productsFile, `${JSON.stringify(products, null, 2)}\n`);
+await writeFile(settingsFile, `${JSON.stringify(settings, null, 2)}\n`);
+console.log(`[promo] ended ${promo.endsAt}: ${changed} products back on pre-discount prices, promo switched off.`);

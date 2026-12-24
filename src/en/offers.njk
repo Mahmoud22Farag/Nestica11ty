@@ -3,8 +3,9 @@ layout: layouts/base.njk
 lang: en
 permalink: /en/offers/
 title: Nestica Outdoor Furniture Offers
-description: Current Nestica offers - 10% off until 31 December, the Full Set offer (dining set + umbrella), the corner set and side umbrella, and the cafés and restaurants offer.
+eleventyComputed:
+  description: "Current Nestica offers{% if settings.promo.active %} - 10% off until 31 December{% endif %}: the Full Set offer (dining set + umbrella), the corner set and side umbrella, and the cafés and restaurants offer."
 ---
 {% include "components/promo-bar.njk" %}
-<section class="offers-landing-hero"><div class="container"><span class="section-kicker">Nestica Offers</span><h1>Nestica Winter Offers</h1><p>10% off until 31 December, and the prices on the site already include the discount. You pay 25% upfront and the rest after you inspect it.</p><a href="#offersGrid" class="btn btn-warning rounded-pill px-4 py-2 fw-bold">See the Offers</a></div></section>
-<section class="container my-5" id="offersGrid"><div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4"><div><span class="section-kicker">Until 31 December</span><h2 class="fw-bold mb-1">Current Offers</h2><p class="text-muted mb-0">Delivery in 7 to 10 days.</p></div><a class="btn btn-outline-dark rounded-pill" href="{{ '/en/products/' | url }}">All Products</a></div>{% include "components/offer-bundles.njk" %}</section>
+<section class="offers-landing-hero"><div class="container"><span class="section-kicker">Nestica Offers</span><h1>{% if settings.promo.active %}Nestica Winter Offers{% else %}Nestica Offers{% endif %}</h1><p>{% if settings.promo.active %}10% off until 31 December, and the prices on the site already include the discount. {% endif %}You pay 25% upfront and the rest after you inspect it.</p><a href="#offersGrid" class="btn btn-warning rounded-pill px-4 py-2 fw-bold">See the Offers</a></div></section>
+<section class="container my-5" id="offersGrid"><div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4"><div><span class="section-kicker">{% if settings.promo.active %}Until 31 December{% else %}Nestica Offers{% endif %}</span><h2 class="fw-bold mb-1">Current Offers</h2><p class="text-muted mb-0">Delivery in 7 to 10 days.</p></div><a class="btn btn-outline-dark rounded-pill" href="{{ '/en/products/' | url }}">All Products</a></div>{% include "components/offer-bundles.njk" %}</section>

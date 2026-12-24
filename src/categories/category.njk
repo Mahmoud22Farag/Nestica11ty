@@ -6,8 +6,8 @@ pagination:
 permalink: "/categories/{{ category.slug }}/"
 layout: layouts/base.njk
 eleventyComputed:
-  title: "{{ category.seo_title }}"
-  description: "{{ category.meta_description }}"
+  title: "{{ category.seo_title | fillMinPrice(products, category.slug) }}"
+  description: "{{ category.meta_description | fillMinPrice(products, category.slug) }}"
   image: "{{ category.image }}"
   alternateEnPath: "/en/categories/{{ category.slug_en }}/"
 ---
