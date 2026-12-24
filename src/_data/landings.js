@@ -30,7 +30,7 @@ export default function () {
       : { min: 0, max: 0, minText: "0", maxText: "0", count: 0 };
   };
   const seatsOf = (p) => {
-    const m = `${p.name} ${p.card_description || ""}`.match(/(\d+)\s*(أفراد|فرد|كرسي|مقعد)/);
+    const m = `${p.name} ${p.card_description || ""}`.match(/(\d+)\s*(أفراد|فرد|كرسي|مقاعد|مقعد)/);
     return m ? Number(m[1]) : 0;
   };
   const byPrice = (a, b) => (Number(a.price) || 0) - (Number(b.price) || 0);
@@ -97,6 +97,20 @@ export default function () {
     { q: "إزاي أطلب وأدفع؟", a: `بتبعت المنتج والمقاس واللون على واتساب، وبعد تأكيد التفاصيل بتدفع عربون ${deposit}% ويبدأ التنفيذ، والباقي عند الاستلام.` },
     { q: "فيه ضمان؟", a: `أيوه، ضمان ${warranty} على المنتجات حسب شروط صفحة الضمان.` }
   ];
+
+  // ---------- 6) Ramadan gatherings (seasonal) ----------
+  // Ramadan 1448 is expected around 8 February 2027. The order-by line only
+  // shows while there is still time for made-to-order delivery.
+  const ramadanStart = Date.parse("2027-02-08T00:00:00+02:00");
+  const orderBy = ramadanStart - (Number(settings.leadTimeMaxDays) + 1) * 86400000;
+  const orderByText = new Date(orderBy).toLocaleDateString("ar-EG", { day: "numeric", month: "long", timeZone: "Africa/Cairo" });
+  const ramadanSoon = Date.now() < orderBy;
+  const bigSets = products
+    .filter((p) => !p.name.startsWith("سفرة") && p.category_slug !== "سفر" && p.category_slug !== "شمسيات")
+    .filter((p) => seatsOf(p) >= 6 || /ركنة|L-shape|L شكل|\bL\b/.test(`${p.name} ${p.card_description || ""}`))
+    .sort(byPrice);
+  const bigDining = dining.filter((p) => seatsOf(p) >= 6);
+  const ramadanAll = range([...bigSets, ...bigDining]);
 
   return [
     {
@@ -252,6 +266,37 @@ export default function () {
         ...commonFaqs
       ],
       whatsapp: "عاوز أثاث روف/بلكونة في مصر الجديدة"
+    },
+    {
+      slug: "جلسات-رمضان",
+      kicker: "رمضان",
+      seo_title: "جلسات رمضان في الجاردن والروف: ركنات وسفر 6 و8 أفراد",
+      h1: "جلسات رمضان في الجاردن والروف",
+      meta_description: `جهّز جلسة رمضان والعزومات في الجاردن أو الروف: ركنات L وأطقم كبيرة وسفر 6 و8 أفراد من ${ramadanAll.minText} جنيه. تنفيذ ${lead} أيام وتوصيل القاهرة والجيزة.`.slice(0, 158),
+      image: (bigSets[bigSets.length - 1] || bigDining[0] || {}).main_image,
+      answer: `${ramadanSoon ? `علشان الطقم يوصلك قبل رمضان، اطلب قبل ${orderByText}: كل منتجات نستيكا بتتعمل بالطلب في ${lead} أيام. ` : ""}جلسات وسفر العزومات عند نستيكا من ${ramadanAll.minText} لـ ${ramadanAll.maxText} جنيه: ركنات L وأطقم 6 مقاعد أو أكتر، وسفر 6 و8 أفراد.`,
+      intro: [
+        "في رمضان القعدة بتطلع برة: فطار على الروف، وسحور في الجاردن، وعزومات العيلة والأصحاب. والجلسة المناسبة هي اللي بتقعد عدد كبير براحة وتستحمل الاستخدام اليومي طول الشهر.",
+        "للعزومات الكبيرة، السفرة 8 أفراد أو ركنة L مع ترابيزة وسط بيوفروا مكان لكل الناس من غير كراسي إضافية. ولو المساحة روف أو تراس، الأطقم الدوبار والحديد الخفيف بتتحرك بسهولة وتتشال بعد العزومة.",
+        "كل الأطقم بتتعمل بالطلب، فتقدر تختار المقاس واللون وقماش المراتب. ولو عايز ظل للفطار في الجاردن، ضيف شمسية جانبية تغطي الجلسة كلها."
+      ],
+      table: null,
+      groups: [
+        { title: "ركنات وجلسات كبيرة للعزومات", anchor: "big-sets", product_ids: ids(bigSets) },
+        { title: "سفر 6 و8 أفراد", anchor: "dining", product_ids: ids(bigDining) }
+      ].filter((g) => g.product_ids.length),
+      related: [
+        { label: "سفرة جاردن", href: "/سفرة-جاردن/" },
+        { label: "ركنة حديقة", href: "/ركنة-حديقة/" },
+        { label: "شمسيات جانبية", href: "/شمسيات-كافيهات-ومطاعم/" },
+        { label: "أثاث روف", href: "/spaces/roof/" }
+      ],
+      faqs: [
+        { q: "لو طلبت دلوقتي هيوصل قبل رمضان؟", a: `التنفيذ ${lead} أيام من تأكيد الطلب ودفع العربون${ramadanSoon ? `، فلو طلبت قبل ${orderByText} الطقم بيوصلك قبل أول رمضان` : ""}.` },
+        { q: "أنهي جلسة تناسب عزومة 10 أفراد؟", a: "ركنة L كبيرة مع ترابيزة وسط وكرسيين، أو سفرة 8 أفراد مع بف إضافي. ابعت مقاسات المكان والفريق يرشحلك." },
+        ...commonFaqs
+      ],
+      whatsapp: "عاوز جلسة لرمضان، عدد الأفراد تقريبًا:"
     },
     {
       slug: "نستيكا-في-سطور",
