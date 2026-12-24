@@ -7,8 +7,8 @@ permalink: "/en/categories/{{ category.slug_en }}/"
 layout: layouts/base.njk
 lang: en
 eleventyComputed:
-  title: "{{ category.seo_title_en }}"
-  description: "{{ category.meta_description_en }}"
+  title: "{{ category.seo_title_en | fillMinPrice(products, category.slug) }}"
+  description: "{{ category.meta_description_en | fillMinPrice(products, category.slug) }}"
   image: "{{ category.image }}"
   alternateArPath: "/categories/{{ category.slug }}/"
 ---

@@ -8,6 +8,9 @@ on:
     # in Google data and the Merchant feed never falls in the past.
     schedule:
         - cron: "17 2 * * 0"
+        # 00:05 Cairo on 1 January: the winter promo ends, prices go back up
+        # (scripts/promo-expiry.mjs runs before every build).
+        - cron: "5 22 31 12 *"
     # Allows a manual rebuild from the Actions tab.
     workflow_dispatch:
 

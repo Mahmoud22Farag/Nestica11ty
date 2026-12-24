@@ -2,7 +2,8 @@
 layout: layouts/base.njk
 permalink: /offers/
 title: عروض أثاث Outdoor من نستيكا
-description: عروض نستيكا الحالية - خصم ١٠٪ لحد ٣١ ديسمبر، عرض الطقم الكامل (سفرة + شمسية)، الركنة والشمسية الجانبية، وعرض الكافيهات والمطاعم.
+eleventyComputed:
+  description: "عروض نستيكا الحالية{% if settings.promo.active %} - خصم ١٠٪ لحد ٣١ ديسمبر{% endif %}: عرض الطقم الكامل (سفرة + شمسية)، الركنة والشمسية الجانبية، وعرض الكافيهات والمطاعم."
 ---
 
 {% include "components/promo-bar.njk" %}
@@ -10,8 +11,8 @@ description: عروض نستيكا الحالية - خصم ١٠٪ لحد ٣١ د
 <section class="offers-landing-hero">
   <div class="container">
     <span class="section-kicker">عروض نستيكا</span>
-    <h1>عروض الشتا من نستيكا</h1>
-    <p>خصم ١٠٪ لحد ٣١ ديسمبر، والأسعار المعروضة في الموقع بعد الخصم. بتدفع ٢٥٪ مقدم والباقي بعد ما تعاين.</p>
+    <h1>{% if settings.promo.active %}عروض الشتا من نستيكا{% else %}عروض نستيكا{% endif %}</h1>
+    <p>{% if settings.promo.active %}خصم ١٠٪ لحد ٣١ ديسمبر، والأسعار المعروضة في الموقع بعد الخصم. {% endif %}بتدفع ٢٥٪ مقدم والباقي بعد ما تعاين.</p>
     <a href="#offersGrid" class="btn btn-warning rounded-pill px-4 py-2 fw-bold">شوف العروض</a>
   </div>
 </section>
@@ -19,7 +20,7 @@ description: عروض نستيكا الحالية - خصم ١٠٪ لحد ٣١ د
 <section class="container my-5" id="offersGrid">
   <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
     <div>
-      <span class="section-kicker">لحد ٣١ ديسمبر</span>
+      <span class="section-kicker">{% if settings.promo.active %}لحد ٣١ ديسمبر{% else %}عروض نستيكا{% endif %}</span>
       <h2 class="fw-bold mb-1">العروض الحالية</h2>
       <p class="text-muted mb-0">التسليم من ٧ لـ١٠ أيام.</p>
     </div>

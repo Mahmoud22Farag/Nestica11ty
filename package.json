@@ -11,7 +11,7 @@
     "prestart": "npm run check",
     "start": "eleventy --config=eleventy.config.js --serve",
     "dev": "eleventy --config=eleventy.config.js --serve",
-    "prebuild": "npm run check",
+    "prebuild": "npm run check && node scripts/promo-expiry.mjs",
     "build": "eleventy --config=eleventy.config.js",
     "clean": "node scripts/clean.mjs",
     "og": "npm run build && node scripts/og-images.mjs"

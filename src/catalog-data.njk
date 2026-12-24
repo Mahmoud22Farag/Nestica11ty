@@ -1,0 +1,8 @@
+---
+permalink: /assets/js/catalog-data.js
+eleventyExcludeFromCollections: true
+---
+{#- Cart catalog, built from products.json so prices always match the pages
+    (including the automatic price switch when the promo ends). -#}
+{%- set catalog = {} -%}
+window.NESTICA_CATALOG={{ products | cartCatalog | safe }};
