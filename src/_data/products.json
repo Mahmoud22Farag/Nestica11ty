@@ -2291,69 +2291,6 @@
     "dimensions_en": "Sofa (×2): W 200 cm\nChair: W 70 cm\nTable: W 90 × D 60 cm"
   },
   {
-    "id": 57,
-    "name": "طقم كورنر",
-    "price": 18000,
-    "category": "حديد بإضافة خشب",
-    "category_id": 3,
-    "is_active": true,
-    "spaces": [
-      "balcony",
-      "garden",
-      "terrace",
-      "roof"
-    ],
-    "slug": "product-57-طقم-كورنر-ركنة-L-أرضية-4-مقعد-حديد-خشب",
-    "main_image": "/assets/images/optimized/a04268e3e45a.webp",
-    "gallery": [
-      "/assets/images/optimized/a04268e3e45a.webp",
-      "/assets/images/optimized/3a444e711de3.webp"
-    ],
-    "catalog_title": "طقم كورنر | EGP 18,000",
-    "card_description": "ركنة L أرضية 4 مقعد حديد + خشب",
-    "feed_title": "طقم كورنر | EGP 18,000",
-    "description": "ركنة L shape وطاولة\n\nالخامات\n\n» حديد دهان إلكتروستاتيك ضد العوامل الجوية \n»  قماش ووتر بروف صن بيتش مستورد أصلي عالي الجودة  \n»  سطح الطاولة خشب\nقابل للتغيير إلى زجاج أو معدن أو بديل رخام أو رخام طبيعي*\n\n\nعباره عن. 2 كنبة: \nالكنبة 2 مقعد ف الجنب الايمن 120 سم\nالكنبة 3 مقعد ف الجنب الايسر: 180سم\n» الترابيزه: 6090سم\nالمقاسات قابله للتعديل*\n\n\nالألوان\n»  القماش:  رمادي \n» دهان المعدن: رمادي \nمتاح التعديل في الألوان\n\n\nكثافة الاسفنج: 35\nارتفاع الاسفنج: 12 سم\nقابل للزيادة",
-    "category_name": "أثاث حديد مع خشب",
-    "category_slug": "حديد-بأضافة-خشب",
-    "material": "حديد وخشب",
-    "sku": "NST-0057",
-    "is_featured": false,
-    "is_ready": false,
-    "has_real_delivery": false,
-    "description_ar": "ركنة L shape وطاولة\n\nالخامات\n\n» حديد دهان إلكتروستاتيك ضد العوامل الجوية \n»  قماش ووتر بروف صن بيتش مستورد أصلي عالي الجودة  \n»  سطح الطاولة خشب\nقابل للتغيير إلى زجاج أو معدن أو بديل رخام أو رخام طبيعي*\n\n\nعباره عن. 2 كنبة: \nالكنبة 2 مقعد ف الجنب الايمن 120 سم\nالكنبة 3 مقعد ف الجنب الايسر: 180سم\n» الترابيزه: 6090سم\nالمقاسات قابله للتعديل*\n\n\nالألوان\n»  القماش:  رمادي \n» دهان المعدن: رمادي \nمتاح التعديل في الألوان\n\n\nكثافة الاسفنج: 35\nارتفاع الاسفنج: 12 سم\nقابل للزيادة",
-    "seo_title": "طقم كورنر | أثاث Outdoor في مصر",
-    "seo_description": "تعرف على طقم كورنر من نستيكا: ركنة L shape وطاولة الخامات » حديد دهان إلكتروستاتيك ضد العوامل الجوية » قماش ووتر بروف صن بيتش مستورد أصلي عالي الجودة » سط",
-    "main_image_width": 1080,
-    "main_image_height": 1210,
-    "name_en": "Set Corner",
-    "card_description_en": "L-shaped low 4-seat metal & wood corner",
-    "material_en": "Metal and wood",
-    "category_name_en": "Metal and Wood Outdoor Furniture",
-    "description_en": "Materials\n\n» Metal with electrostatic outdoor coating\n» High-quality imported Sun Beach waterproof fabric\n» Custom outdoor product specifications are available from Nestica. Contact the team to confirm materials, dimensions, colors, and availability.\nCan be changed to glass, metal, marble-look surface, or marble*\n\n» Table: 6090cm\n\nColors\n» Fabric: Gray\n» Metal color: Gray\n\nFoam density: 35\nFoam thickness: 12 cm\nCan be increased\n\nCustomization, final dimensions, colors and availability should be confirmed with Nestica before ordering.",
-    "seo_title_en": "Set Corner | Outdoor Furniture in Egypt",
-    "seo_description_en": "Explore Set Corner from Nestica. View the base price, materials, specifications, customization options and suitable outdoor spaces in Egypt.",
-    "catalog_title_en": "Set Corner | EGP 18,000",
-    "feed_title_en": "Set Corner | EGP 18,000",
-    "category_slug_en": "metal-and-wood-outdoor-furniture",
-    "slug_en": "p57-set-corner",
-    "image_variants": [
-      {
-        "src": "/assets/images/optimized/a04268e3e45a-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/images/optimized/a04268e3e45a-960.webp",
-        "width": 960
-      },
-      {
-        "src": "/assets/images/optimized/a04268e3e45a.webp",
-        "width": 1080
-      }
-    ],
-    "dimensions": "الضلع 2 مقعد: 120 سم · الضلع 3 مقعد: 180 سم · الترابيزة: 60 × 90 سم",
-    "dimensions_en": "2-seat side: 120 cm · 3-seat side: 180 cm · Table: 60 × 90 cm"
-  },
-  {
     "id": 58,
     "name": "طقم دوبار جراند",
     "price": 22050,
@@ -3932,61 +3869,6 @@
       {
         "src": "/assets/images/optimized/373ceb00f16e.webp",
         "width": 735
-      }
-    ]
-  },
-  {
-    "id": 98,
-    "name": "سفرة تريك ديلوكس",
-    "price": 18000,
-    "category": "سفر",
-    "category_id": 5,
-    "is_active": true,
-    "slug": "product-98-سفرة-تريك-ديلوكس-8-كرسي-معدن-دوبار-جوانب",
-    "main_image": "/assets/images/optimized/c802e9f98890.webp",
-    "gallery": [
-      "/assets/images/optimized/c802e9f98890.webp"
-    ],
-    "catalog_title": "سفرة تريك ديلوكس | EGP 18,000",
-    "card_description": "8 كرسي معدن + دوبار جوانب",
-    "feed_title": "سفرة تريك ديلوكس | EGP 18,000",
-    "description": "المكونات: 8 كراسي وطاولة\n\nالخامات\n\n» حديد مجلفن للحمايه من العوامل الجوية بشكل كامل\n\n» قماش ووتر بروف عالي الجودة \n\n» دوبار قوي ومتين ومعالج ضد العوامل الجوية \n\nدهان المعدن: رصاصي\nالقماش: بيج\nالدوبار: رصاصي\n\nمتاح تغيير الألوان\n\nكثافة الاسفنج: 35\nارتفاع: 10سم",
-    "category_name": "سفر Outdoor",
-    "category_slug": "سفر",
-    "material": "خامات متعددة حسب الموديل",
-    "spaces": [
-      "garden",
-      "roof",
-      "cafe-and-restaurant"
-    ],
-    "sku": "NST-0098",
-    "is_featured": false,
-    "is_ready": false,
-    "has_real_delivery": false,
-    "description_ar": "المكونات: 8 كراسي وطاولة\n\nالخامات\n\n» حديد مجلفن للحمايه من العوامل الجوية بشكل كامل\n\n» قماش ووتر بروف عالي الجودة \n\n» دوبار قوي ومتين ومعالج ضد العوامل الجوية \n\nدهان المعدن: رصاصي\nالقماش: بيج\nالدوبار: رصاصي\n\nمتاح تغيير الألوان\n\nكثافة الاسفنج: 35\nارتفاع: 10سم",
-    "seo_title": "سفرة تريك ديلوكس | أثاث Outdoor في مصر",
-    "seo_description": "تعرف على سفرة تريك ديلوكس من نستيكا: المكونات: 8 كراسي وطاولة الخامات » حديد مجلفن للحمايه من العوامل الجوية بشكل كامل » قماش ووتر بروف عالي الجودة » دوبار",
-    "main_image_width": 640,
-    "main_image_height": 640,
-    "name_en": "Trek Dining Set Deluxe",
-    "card_description_en": "8 metal chairs with rope sides",
-    "material_en": "Multiple materials, depending on the model",
-    "category_name_en": "Outdoor Dining Sets",
-    "description_en": "Materials\n\n» Galvanized metal for full outdoor protection\n\n» High-quality waterproof fabric\n\n» Strong, durable, outdoor-treated rope\n\nMetal color: Gray\nFabric: Beige\nRope: Gray\n\nFoam density: 35\nHeight: 10cm\n\nCustomization, final dimensions, colors and availability should be confirmed with Nestica before ordering.",
-    "seo_title_en": "Trek Dining Set Deluxe | Outdoor Furniture in Egypt",
-    "seo_description_en": "Explore Trek Dining Set Deluxe from Nestica. View the base price, materials, specifications, customization options and suitable outdoor spaces in Egypt.",
-    "catalog_title_en": "Trek Dining Set Deluxe | EGP 18,000",
-    "feed_title_en": "Trek Dining Set Deluxe | EGP 18,000",
-    "category_slug_en": "outdoor-dining-sets",
-    "slug_en": "p98-trek-dining-set-deluxe",
-    "image_variants": [
-      {
-        "src": "/assets/images/optimized/c802e9f98890-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/images/optimized/c802e9f98890.webp",
-        "width": 640
       }
     ]
   },
