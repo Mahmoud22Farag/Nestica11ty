@@ -272,6 +272,21 @@ export default function (eleventyConfig) {
     return clean || "/";
   });
 
+  // Delivery is free when both fees in settings.delivery are 0.
+  eleventyConfig.addFilter("freeDelivery", (settings = {}) =>
+    !Number(settings?.delivery?.cairoGiza || 0) && !Number(settings?.delivery?.otherGovernorates || 0)
+  );
+
+  // "7 مقاعد + 2 بف" / "7 seats + 2 poufs"
+  eleventyConfig.addFilter("seatsLabel", (product = {}, lang = "ar") => {
+    const n = Number(product?.seats || 0);
+    const p = Number(product?.poufs || 0);
+    if (!n) return "";
+    if (lang === "en") return `${n} seat${n > 1 ? "s" : ""}${p ? ` + ${p} pouf${p > 1 ? "s" : ""}` : ""}`;
+    const seats = n === 1 ? "مقعد واحد" : n === 2 ? "مقعدين" : n <= 10 ? `${n} مقاعد` : `${n} مقعد`;
+    return `${seats}${p ? ` + ${p > 1 ? `${p} ` : ""}بف` : ""}`;
+  });
+
   eleventyConfig.addFilter("egp", (value) =>
     `${Number(value || 0).toLocaleString("en-US")} EGP`
   );
@@ -346,7 +361,9 @@ export default function (eleventyConfig) {
     const parts = [
       `${name}${spec && !name.includes(spec) ? `: ${spec}` : ""}.`,
       `${keywordFor(product)} من نستيكا بسعر ${arNum(product.price)} جنيه،`,
-      `تنفيذ ${min}–${max} أيام وتوصيل للقاهرة والجيزة.`
+      !Number(settings?.delivery?.cairoGiza || 0) && !Number(settings?.delivery?.otherGovernorates || 0)
+        ? `تنفيذ ${min}–${max} أيام والتوصيل مجاني لكل مصر.`
+        : `تنفيذ ${min}–${max} أيام وتوصيل للقاهرة والجيزة.`
     ];
     let out = parts.join(" ");
     if (out.length > 160) out = [parts[0], parts[1].replace(/،$/, "."), ].join(" ");

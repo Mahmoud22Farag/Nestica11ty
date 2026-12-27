@@ -27,7 +27,13 @@
     "textAr": "عرض الشتا: خصم ١٠٪ لحد ٣١ ديسمبر",
     "noteAr": "الأسعار المعروضة بعد الخصم",
     "textEn": "Winter offer: 10% off until 31 December",
-    "noteEn": "Prices shown already include the discount"
+    "noteEn": "Prices shown already include the discount",
+    "next": {
+      "delivery": {
+        "cairoGiza": 0,
+        "otherGovernorates": 0
+      }
+    }
   },
   "payment": {
     "depositPercent": 25

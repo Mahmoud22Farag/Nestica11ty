@@ -138,6 +138,8 @@ function updateCartTotals(subtotal) {
   if (deliveryEl) {
     deliveryEl.textContent = !delivery
       ? (isEnglish ? "Choose area" : "اختار المنطقة")
+      : !delivery.fee
+        ? (isEnglish ? "Free" : "مجاني")
       : sets > 1
         ? `${delivery.fee.toLocaleString("en-US")} × ${sets} = ${fee.toLocaleString("en-US")} EGP`
         : `${fee.toLocaleString("en-US")} EGP`;
@@ -243,12 +245,14 @@ function sendCartToWhatsApp(phone) {
   const sets = cartSetCount(cart);
   const deliveryFee = deliveryTotal(delivery, sets);
   const grandTotal = total + deliveryFee;
-  const deliveryLine = sets > 1
+  const deliveryLine = !delivery.fee
+    ? (isEnglish ? "Free" : "مجاني")
+    : sets > 1
     ? `${delivery.fee.toLocaleString("en-US")} × ${sets} = ${deliveryFee.toLocaleString("en-US")}`
     : deliveryFee.toLocaleString("en-US");
   message += isEnglish
-    ? `Products: ${total.toLocaleString("en-US")} EGP\nDelivery: ${deliveryLine} EGP\nTotal: ${grandTotal.toLocaleString("en-US")} EGP`
-    : `المنتجات: ${total.toLocaleString("en-US")} جنيه\nالتوصيل: ${deliveryLine} جنيه\nالإجمالي: ${grandTotal.toLocaleString("en-US")} جنيه`;
+    ? `Products: ${total.toLocaleString("en-US")} EGP\nDelivery: ${deliveryLine}${delivery.fee ? " EGP" : ""}\nTotal: ${grandTotal.toLocaleString("en-US")} EGP`
+    : `المنتجات: ${total.toLocaleString("en-US")} جنيه\nالتوصيل: ${deliveryLine}${delivery.fee ? " جنيه" : ""}\nالإجمالي: ${grandTotal.toLocaleString("en-US")} جنيه`;
   const deposit = depositAmount(total);
   message += isEnglish
     ? `\nDeposit (${depositPercent()}%): ${deposit.toLocaleString("en-US")} EGP\nBalance on delivery after inspection: ${(grandTotal - deposit).toLocaleString("en-US")} EGP\nAny customization to be confirmed with the team.`
