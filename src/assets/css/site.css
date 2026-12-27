@@ -1693,3 +1693,15 @@ textarea:focus-visible,
   .product-main-wrap > img{max-height:52vh;object-fit:contain;background:#eef1f4}
   .product-page-section .row.g-5{--bs-gutter-y:1.25rem}
 }
+
+/* Seats, seat price and what the price includes (from 1 January 2027 prices) */
+.price-breakdown{margin:0 0 18px;padding:14px 16px;border:1px solid var(--border);border-radius:14px;background:var(--cream)}
+.price-seats{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:0;color:var(--navy)}
+.price-seats strong{font-size:1.05rem;font-weight:900}
+.price-pieces-title{margin:10px 0 4px;font-weight:800;color:var(--navy)}
+.price-pieces{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0;list-style:none;color:var(--text)}
+.price-pieces .bi{color:var(--success)}
+.card-seats{margin:0 0 8px;font-size:.88rem;color:var(--muted)}
+.card-seats strong{color:var(--navy)}
+.product-facts .ltr-num{display:inline-block;direction:ltr;unicode-bidi:isolate}
+.product-facts > .fact-section,.product-facts > .fact-dimensions{grid-column:1/-1}
