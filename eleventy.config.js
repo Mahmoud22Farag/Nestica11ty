@@ -272,9 +272,10 @@ export default function (eleventyConfig) {
     return clean || "/";
   });
 
-  // Delivery is free when both fees in settings.delivery are 0.
+  // Free delivery offer: free in Cairo & Giza, and elsewhere once the order
+  // reaches settings.delivery.freeFrom (below it, otherGovernorates per set).
   eleventyConfig.addFilter("freeDelivery", (settings = {}) =>
-    !Number(settings?.delivery?.cairoGiza || 0) && !Number(settings?.delivery?.otherGovernorates || 0)
+    !Number(settings?.delivery?.cairoGiza || 0) && Number(settings?.delivery?.freeFrom || 0) > 0
   );
 
   // "7 مقاعد + 2 بف" / "7 seats + 2 poufs"
@@ -361,8 +362,8 @@ export default function (eleventyConfig) {
     const parts = [
       `${name}${spec && !name.includes(spec) ? `: ${spec}` : ""}.`,
       `${keywordFor(product)} من نستيكا بسعر ${arNum(product.price)} جنيه،`,
-      !Number(settings?.delivery?.cairoGiza || 0) && !Number(settings?.delivery?.otherGovernorates || 0)
-        ? `تنفيذ ${min}–${max} أيام والتوصيل مجاني لكل مصر.`
+      !Number(settings?.delivery?.cairoGiza || 0) && Number(settings?.delivery?.freeFrom || 0) > 0
+        ? `تنفيذ ${min}–${max} أيام وتوصيل مجاني للقاهرة والجيزة.`
         : `تنفيذ ${min}–${max} أيام وتوصيل للقاهرة والجيزة.`
     ];
     let out = parts.join(" ");
