@@ -31,7 +31,8 @@
     "next": {
       "delivery": {
         "cairoGiza": 0,
-        "otherGovernorates": 0
+        "otherGovernorates": 2000,
+        "freeFrom": 20000
       }
     }
   },

@@ -112,11 +112,14 @@ function clearCart() {
   renderCart();
 }
 
-function getDeliveryChoice() {
+// data-free-from: an order at or above it ships free to that area.
+function getDeliveryChoice(subtotal) {
   const select = document.getElementById("deliveryArea");
   const option = select?.selectedOptions?.[0];
   if (!select || !option || !select.value) return null;
-  return { value: select.value, fee: Number(option.dataset.fee || 0), label: option.textContent.split(" — ")[0].trim() };
+  const freeFrom = Number(option.dataset.freeFrom || 0);
+  const fee = freeFrom && subtotal >= freeFrom ? 0 : Number(option.dataset.fee || 0);
+  return { value: select.value, fee, label: option.textContent.split(" — ")[0].trim() };
 }
 
 function cartSetCount(cart = getCart()) {
@@ -130,7 +133,7 @@ function deliveryTotal(delivery, sets) {
 
 function updateCartTotals(subtotal) {
   const isEnglish = document.documentElement.lang === "en";
-  const delivery = getDeliveryChoice();
+  const delivery = getDeliveryChoice(subtotal);
   const sets = cartSetCount();
   const fee = deliveryTotal(delivery, sets);
   const deliveryEl = document.getElementById("cartDelivery");
@@ -218,7 +221,8 @@ function sendCartToWhatsApp(phone) {
     if (!name) nameInput?.focus(); else if (!customerPhone) phoneInput?.focus(); else addressInput?.focus();
     return;
   }
-  const delivery = getDeliveryChoice();
+  const subtotal = cart.reduce((sum, item) => sum + Number(item.price || 0) * Number(item.quantity || 1), 0);
+  const delivery = getDeliveryChoice(subtotal);
   if (!delivery) {
     alert(isEnglish ? "Please choose your delivery area." : "من فضلك اختار منطقة التوصيل.");
     document.getElementById("deliveryArea")?.focus();
