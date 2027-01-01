@@ -83,7 +83,7 @@ eleventyComputed:
           <img src="{{ delivery.image | url }}" alt="{{ delivery.alt_ar }}" width="{{ delivery.image_width }}" height="{{ delivery.image_height }}" loading="lazy" decoding="async">
         </a>
         <div class="delivery-card-body">
-          <div class="delivery-tags"><span><i class="bi bi-geo-alt"></i> {{ delivery.location_ar }}</span><span>{{ delivery.space_name }}</span>{% if delivery.price %}<span class="delivery-price-tag{% if delivery.price_is_estimate %} is-estimate{% endif %}">{% if delivery.price_is_estimate %}تقريبًا {% endif %}{{ delivery.price | egp }}</span>{% endif %}</div>
+          <div class="delivery-tags"><span><i class="bi bi-geo-alt"></i> {{ delivery.location_ar }}</span><span>{{ delivery.space_name }}</span></div>
           <h3 class="h5">{{ delivery.title_ar }}</h3>
           <div class="delivery-actions">
             {% if delivery.product_slug %}<a class="btn btn-dark rounded-pill" href="{{ ('/products/' + delivery.product_slug + '/') | url }}">اطلب نفس الطقم</a>{% else %}<a class="btn btn-dark rounded-pill" href="{{ ('/categories/' + delivery.category_slug + '/') | url }}">موديلات مشابهة</a>{% endif %}
