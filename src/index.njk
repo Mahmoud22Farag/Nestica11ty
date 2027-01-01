@@ -64,7 +64,7 @@ image: /assets/images/new-hero.webp
     <div class="col-lg-4 col-md-6">
       <a href="{{ '/real-deliveries/' | url }}#delivery-{{ delivery.id }}" class="delivery-preview-card">
         <img src="{{ delivery.image | url }}" alt="{{ delivery.alt_ar }}" width="{{ delivery.image_width }}" height="{{ delivery.image_height }}" loading="lazy" decoding="async">
-        <div class="delivery-preview-overlay"><span>{{ delivery.space_name }}</span><h3>{{ delivery.title_ar }}</h3>{% if delivery.price %}<small>{% if delivery.price_is_estimate %}تقريبًا {% endif %}{{ delivery.price | egp }}</small>{% endif %}</div>
+        <div class="delivery-preview-overlay"><span>{{ delivery.space_name }}</span><h3>{{ delivery.title_ar }}</h3></div>
       </a>
     </div>
     {% endif %}{% endfor %}

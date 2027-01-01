@@ -3,14 +3,14 @@ layout: layouts/base.njk
 lang: en
 title: Real Outdoor Furniture Deliveries
 permalink: /en/real-deliveries/
-description: See real Nestica outdoor furniture deliveries and prices in Heliopolis and the North Coast, including home and hospitality products.
+description: See real Nestica outdoor furniture deliveries in Heliopolis and the North Coast, including home and hospitality products.
 image: /assets/images/deliveries/delivery-224-grand-hospitality-package.webp
 ---
 <section class="deliveries-hero">
   <div class="container">
     <span class="section-kicker">Real Nestica Deliveries</span>
     <h1>Outdoor Furniture in Real Spaces</h1>
-    <p>Real products and pictured prices from Heliopolis and the North Coast, including lounge sets, dining sets, umbrellas, cafes and restaurants.</p>
+    <p>Real products from Heliopolis and the North Coast, including lounge sets, dining sets, umbrellas, cafes and restaurants.</p>
     <div class="hero-actions">
       <a class="btn btn-warning rounded-pill fw-bold" href="#deliveries-grid">View Deliveries</a>
       <a class="btn btn-outline-light rounded-pill" href="https://wa.me/{{ settings.whatsapp | replace('+','') }}?text={{ 'I would like an outdoor setup similar to a Nestica real delivery' | urlencode }}" target="_blank" rel="noopener" onclick="trackWhatsappLead('real_deliveries_hero_en')"><i class="bi bi-whatsapp"></i> Request a Similar Setup</a>
@@ -20,8 +20,8 @@ image: /assets/images/deliveries/delivery-224-grand-hospitality-package.webp
 
 <section class="container section-space">
   <div class="delivery-intro">
-    <div><span class="section-kicker">More Than Catalog Photos</span><h2>See the Product and Price in a Real Space</h2></div>
-    <p>Each image comes from a real delivery. Prices marked “Approx.” are estimates for the pictured configuration; the final price is confirmed once materials and dimensions are agreed.</p>
+    <div><span class="section-kicker">More Than Catalog Photos</span><h2>See the Product in a Real Space</h2></div>
+    <p>Each image comes from a real delivery. Current prices are on the product pages; the final price is confirmed once materials and dimensions are agreed.</p>
   </div>
 
   <div class="delivery-filters" aria-label="Filter deliveries">
@@ -44,7 +44,6 @@ image: /assets/images/deliveries/delivery-224-grand-hospitality-package.webp
             {% if delivery.location_en %}<span><i class="bi bi-geo-alt"></i> {{ delivery.location_en }}</span>{% endif %}
             <span>{{ delivery.space_name_en }}</span>
             <a href="{{ ('/categories/' + (delivery.category_slug | categorySlugFor('en')) + '/') | localeUrl('en') | url }}">{{ delivery.category_name_en }}</a>
-            {% if delivery.price %}<span class="delivery-price-tag{% if delivery.price_is_estimate %} is-estimate{% endif %}">{% if delivery.price_is_estimate %}Approx. {% endif %}{{ delivery.price | egp }}</span>{% endif %}
           </div>
           <h2>{{ delivery.title_en }}</h2>
           <p>{{ delivery.description_en }}</p>

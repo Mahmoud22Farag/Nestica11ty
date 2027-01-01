@@ -9,7 +9,7 @@ image: /assets/images/deliveries/delivery-224-grand-hospitality-package.webp
   <div class="container">
     <span class="section-kicker">Real Nestica Deliveries</span>
     <h1>أثاث Outdoor على الطبيعة</h1>
-    <p>منتجات وأسعار من تنفيذات حقيقية في مصر الجديدة والساحل الشمالي، تشمل الجلسات والسفر والشمسيات وتجهيزات المطاعم والكافيهات.</p>
+    <p>منتجات من تنفيذات حقيقية في مصر الجديدة والساحل الشمالي، تشمل الجلسات والسفر والشمسيات وتجهيزات المطاعم والكافيهات.</p>
     <div class="hero-actions">
       <a class="btn btn-warning rounded-pill fw-bold" href="#deliveries-grid">شوف التنفيذات</a>
       <a class="btn btn-outline-light rounded-pill" href="https://wa.me/{{ settings.whatsapp | replace('+','') }}?text={{ 'عاوز أعمل Outdoor Setup قريب من تسليمات نستيكا' | urlencode }}" target="_blank" rel="noopener" onclick="trackWhatsappLead('real_deliveries_hero')"><i class="bi bi-whatsapp"></i> عاوز تنفيذ مشابه</a>
@@ -19,8 +19,8 @@ image: /assets/images/deliveries/delivery-224-grand-hospitality-package.webp
 
 <section class="container section-space">
   <div class="delivery-intro">
-    <div><span class="section-kicker">مش مجرد صور كتالوج</span><h2>شوف المنتج وسعره داخل مساحة حقيقية</h2></div>
-    <p>كل صورة هنا من تسليم فعلي. الأسعار المعلّمة بكلمة «تقريبي» هي تقدير للتكوين المصور، والسعر النهائي بيتأكد بعد تحديد المقاسات والخامات.</p>
+    <div><span class="section-kicker">مش مجرد صور كتالوج</span><h2>شوف المنتج داخل مساحة حقيقية</h2></div>
+    <p>كل صورة هنا من تسليم فعلي. الأسعار الحالية موجودة على صفحات المنتجات، والسعر النهائي بيتأكد بعد تحديد المقاسات والخامات.</p>
   </div>
 
   <div class="delivery-filters" aria-label="فلترة التسليمات">
@@ -43,7 +43,6 @@ image: /assets/images/deliveries/delivery-224-grand-hospitality-package.webp
             {% if delivery.location_ar %}<span><i class="bi bi-geo-alt"></i> {{ delivery.location_ar }}</span>{% endif %}
             <span>{{ delivery.space_name }}</span>
             <a href="{{ ('/categories/' + delivery.category_slug + '/') | url }}">{{ delivery.category_name }}</a>
-            {% if delivery.price %}<span class="delivery-price-tag{% if delivery.price_is_estimate %} is-estimate{% endif %}">{% if delivery.price_is_estimate %}تقريبًا {% endif %}{{ delivery.price | egp }}</span>{% endif %}
           </div>
           <h2>{{ delivery.title_ar }}</h2>
           <p>{{ delivery.description_ar }}</p>
