@@ -49,6 +49,10 @@ for (const p of products) {
   for (const key of ["catalog_title", "feed_title", "catalog_title_en", "feed_title_en"]) {
     if (p[key]) p[key] = p[key].replace(/EGP [\d,]+$/, `EGP ${Number(p.price || 0).toLocaleString("en-US")}`);
   }
+  // Google descriptions that quote the base price follow it too.
+  const shown = Number(p.price || 0).toLocaleString("en-US");
+  if (p.seo_description) p.seo_description = p.seo_description.replace(/\d[\d,]*(?= جنيه)/, shown);
+  if (p.seo_description_en) p.seo_description_en = p.seo_description_en.replace(/(?<=EGP )\d[\d,]*\d/, shown);
 }
 Object.assign(settings, promo.next || {});
 delete promo.next;
